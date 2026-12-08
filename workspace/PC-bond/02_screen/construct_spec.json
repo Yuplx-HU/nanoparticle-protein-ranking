@@ -1,0 +1,241 @@
+[
+  {
+    "op": "one_hot",
+    "columns": [
+      "np_core"
+    ],
+    "drop_first": true,
+    "handle_unknown": "zero"
+  },
+  {
+    "op": "one_hot",
+    "columns": [
+      "buffer"
+    ],
+    "drop_first": true,
+    "handle_unknown": "zero"
+  },
+  {
+    "op": "one_hot",
+    "columns": [
+      "np_shape"
+    ],
+    "drop_first": true,
+    "handle_unknown": "zero"
+  },
+  {
+    "op": "log1p",
+    "columns": [
+      "size_tem_lat_nm",
+      "size_tem_lon_nm",
+      "size_dls_lat_nm"
+    ],
+    "suffix": "_log"
+  },
+  {
+    "op": "log10",
+    "columns": [
+      "protein_conc_mol_l_a"
+    ],
+    "suffix": "_log10"
+  },
+  {
+    "op": "log10",
+    "columns": [
+      "protein_conc_mol_l_b"
+    ],
+    "suffix": "_log10"
+  },
+  {
+    "op": "polynomial",
+    "columns": [
+      "d_gravy",
+      "d_net_charge_pH7.4",
+      "d_isoelectric_point"
+    ],
+    "degree": 2,
+    "interaction_only": false,
+    "include_bias": false
+  },
+  {
+    "op": "interaction",
+    "a": "d_gravy",
+    "b": "zeta_np_mv",
+    "name": "gravy_x_zeta_np_mv"
+  },
+  {
+    "op": "interaction",
+    "a": "d_gravy",
+    "b": "size_tem_lat_nm",
+    "name": "gravy_x_size_tem_lat_nm"
+  },
+  {
+    "op": "interaction",
+    "a": "d_gravy",
+    "b": "ph",
+    "name": "gravy_x_ph"
+  },
+  {
+    "op": "interaction",
+    "a": "d_gravy",
+    "b": "temperature",
+    "name": "gravy_x_temperature"
+  },
+  {
+    "op": "interaction",
+    "a": "d_net_charge_pH7.4",
+    "b": "zeta_np_mv",
+    "name": "net_charge_pH7.4_x_zeta_np_mv"
+  },
+  {
+    "op": "interaction",
+    "a": "d_net_charge_pH7.4",
+    "b": "size_tem_lat_nm",
+    "name": "net_charge_pH7.4_x_size_tem_lat_nm"
+  },
+  {
+    "op": "interaction",
+    "a": "d_net_charge_pH7.4",
+    "b": "ph",
+    "name": "net_charge_pH7.4_x_ph"
+  },
+  {
+    "op": "interaction",
+    "a": "d_net_charge_pH7.4",
+    "b": "temperature",
+    "name": "net_charge_pH7.4_x_temperature"
+  },
+  {
+    "op": "interaction",
+    "a": "d_isoelectric_point",
+    "b": "zeta_np_mv",
+    "name": "isoelectric_point_x_zeta_np_mv"
+  },
+  {
+    "op": "interaction",
+    "a": "d_isoelectric_point",
+    "b": "size_tem_lat_nm",
+    "name": "isoelectric_point_x_size_tem_lat_nm"
+  },
+  {
+    "op": "interaction",
+    "a": "d_isoelectric_point",
+    "b": "ph",
+    "name": "isoelectric_point_x_ph"
+  },
+  {
+    "op": "interaction",
+    "a": "d_isoelectric_point",
+    "b": "temperature",
+    "name": "isoelectric_point_x_temperature"
+  },
+  {
+    "op": "interaction",
+    "a": "d_hydrophobic_residue_percent",
+    "b": "zeta_np_mv",
+    "name": "hydrophobic_residue_percent_x_zeta_np_mv"
+  },
+  {
+    "op": "interaction",
+    "a": "d_hydrophobic_residue_percent",
+    "b": "size_tem_lat_nm",
+    "name": "hydrophobic_residue_percent_x_size_tem_lat_nm"
+  },
+  {
+    "op": "interaction",
+    "a": "d_hydrophobic_residue_percent",
+    "b": "ph",
+    "name": "hydrophobic_residue_percent_x_ph"
+  },
+  {
+    "op": "interaction",
+    "a": "d_hydrophobic_residue_percent",
+    "b": "temperature",
+    "name": "hydrophobic_residue_percent_x_temperature"
+  },
+  {
+    "op": "interaction",
+    "a": "d_molecular_weight",
+    "b": "zeta_np_mv",
+    "name": "molecular_weight_x_zeta_np_mv"
+  },
+  {
+    "op": "interaction",
+    "a": "d_molecular_weight",
+    "b": "size_tem_lat_nm",
+    "name": "molecular_weight_x_size_tem_lat_nm"
+  },
+  {
+    "op": "interaction",
+    "a": "d_molecular_weight",
+    "b": "ph",
+    "name": "molecular_weight_x_ph"
+  },
+  {
+    "op": "interaction",
+    "a": "d_molecular_weight",
+    "b": "temperature",
+    "name": "molecular_weight_x_temperature"
+  },
+  {
+    "op": "interaction",
+    "a": "d_helix_ratio",
+    "b": "zeta_np_mv",
+    "name": "helix_ratio_x_zeta_np_mv"
+  },
+  {
+    "op": "interaction",
+    "a": "d_helix_ratio",
+    "b": "size_tem_lat_nm",
+    "name": "helix_ratio_x_size_tem_lat_nm"
+  },
+  {
+    "op": "interaction",
+    "a": "d_helix_ratio",
+    "b": "ph",
+    "name": "helix_ratio_x_ph"
+  },
+  {
+    "op": "interaction",
+    "a": "d_helix_ratio",
+    "b": "temperature",
+    "name": "helix_ratio_x_temperature"
+  },
+  {
+    "op": "interaction",
+    "a": "d_gravy",
+    "b": "m_logp",
+    "name": "gravy_x_coating_logp"
+  },
+  {
+    "op": "interaction",
+    "a": "d_net_charge_pH7.4",
+    "b": "m_tpsa",
+    "name": "net_charge_x_coating_tpsa"
+  },
+  {
+    "op": "interaction",
+    "a": "d_hydrophobic_residue_percent",
+    "b": "m_logp",
+    "name": "hydrophobic_pct_x_coating_logp"
+  },
+  {
+    "op": "interaction",
+    "a": "d_molecular_weight",
+    "b": "m_mol_weight",
+    "name": "protein_mw_x_coating_mw"
+  },
+  {
+    "op": "interaction",
+    "a": "d_isoelectric_point",
+    "b": "m_num_h_bond_donors",
+    "name": "pI_x_coating_hbd"
+  },
+  {
+    "op": "gaussian",
+    "a": "d_net_charge_pH7.4",
+    "b": "zeta_np_mv",
+    "sigma": 0.0,
+    "name": "gauss_protein_np_charge"
+  }
+]

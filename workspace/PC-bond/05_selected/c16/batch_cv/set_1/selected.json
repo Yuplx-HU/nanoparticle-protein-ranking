@@ -1,0 +1,35 @@
+{
+  "split": "batch_cv",
+  "set": "set_1",
+  "cond": "c16",
+  "params": {
+    "top_k": 25,
+    "votes": 2,
+    "mean_rank_max": 20,
+    "max_features": 16
+  },
+  "n_outer_train": 278,
+  "n_candidates": 116,
+  "n_features_constructed": 155,
+  "n_hit_before_cap": 59,
+  "n_selected": 16,
+  "selected": [
+    "d_instability_index",
+    "d_kd_hydrophobicity_std",
+    "d_molar_extinction_oxidized",
+    "d_molar_extinction_reduced",
+    "d_net_charge_pH7.4^2",
+    "d_percent_A",
+    "d_percent_P",
+    "d_percent_S",
+    "d_percent_T",
+    "hydrophobic_pct_x_coating_logp",
+    "hydrophobic_residue_percent_x_size_tem_lat_nm",
+    "isoelectric_point_x_size_tem_lat_nm",
+    "molecular_weight_x_size_tem_lat_nm",
+    "pI_x_coating_hbd",
+    "size_dls_lat_nm_log",
+    "zeta_np_mv"
+  ],
+  "note": "特征在完整训练集 outer_train 上筛一次，五折共用同一清单；折内不重选特征；变换器在 outer_train 上 fit，测试集不参与"
+}

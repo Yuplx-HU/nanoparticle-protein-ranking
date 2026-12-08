@@ -1,0 +1,10 @@
+# feature-generation — extra deps beyond the project base (pandas/numpy).
+# Install via conda where possible; RDKit/Mordred are not on PyPI plain wheels.
+#   conda install -c conda-forge rdkit mordred biopython
+#   pip install gor4
+# ESM embeddings are OPTIONAL (only with --add-embeddings): pip install fair-esm torch
+rdkit
+mordred
+biopython
+gor4
+# fair-esm ; torch  # optional, only for --add-embeddings

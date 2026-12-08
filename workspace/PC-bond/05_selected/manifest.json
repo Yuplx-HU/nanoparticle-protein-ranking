@@ -1,0 +1,887 @@
+{
+  "conds": {
+    "c08": {
+      "top_k": 20,
+      "votes": 3,
+      "mean_rank_max": 8,
+      "max_features": 8
+    },
+    "c12": {
+      "top_k": 20,
+      "votes": 3,
+      "mean_rank_max": 15,
+      "max_features": 12
+    },
+    "c16": {
+      "top_k": 25,
+      "votes": 2,
+      "mean_rank_max": 20,
+      "max_features": 16
+    },
+    "c20": {
+      "top_k": 25,
+      "votes": 2,
+      "mean_rank_max": 25,
+      "max_features": 20
+    }
+  },
+  "splits": {
+    "pair_key_strict": {
+      "set_3": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_instability_index",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_P",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c12": {
+          "n_selected": 12,
+          "selected": [
+            "d_instability_index",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_P",
+            "d_percent_S",
+            "d_sequence_length",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "protein_conc_mol_l_b_log10",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "d_sequence_length",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "protein_conc_mol_l_b_log10",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "d_sequence_length",
+            "gravy_x_size_tem_lat_nm",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_pH7.4_x_zeta_np_mv",
+            "net_charge_x_coating_tpsa",
+            "protein_conc_mol_l_b_log10",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log",
+            "size_tem_lat_nm",
+            "zeta_np_mv"
+          ]
+        }
+      }
+    },
+    "batch_cv": {
+      "set_1": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_instability_index",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_net_charge_pH7.4^2",
+            "d_percent_P",
+            "d_percent_T",
+            "molecular_weight_x_size_tem_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c12": {
+          "n_selected": 10,
+          "selected": [
+            "d_instability_index",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_net_charge_pH7.4^2",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_T",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "molecular_weight_x_size_tem_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_net_charge_pH7.4^2",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "isoelectric_point_x_size_tem_lat_nm",
+            "molecular_weight_x_size_tem_lat_nm",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm_log",
+            "zeta_np_mv"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_net_charge_pH7.4^2",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "gravy_x_size_tem_lat_nm",
+            "helix_ratio_x_ph",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "isoelectric_point_x_size_tem_lat_nm",
+            "m_balaban_j",
+            "molecular_weight_x_size_tem_lat_nm",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log",
+            "zeta_np_mv"
+          ]
+        }
+      },
+      "set_2": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_H",
+            "d_percent_T",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "zeta_np_mv"
+          ]
+        },
+        "c12": {
+          "n_selected": 10,
+          "selected": [
+            "buffer_phosphate buffered saline",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_H",
+            "d_percent_T",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "zeta_np_mv"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "buffer_phosphate buffered saline",
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_H",
+            "d_percent_I",
+            "d_percent_T",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "protein_mw_x_coating_mw",
+            "size_dls_lat_nm_log",
+            "zeta_np_mv"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "buffer_phosphate buffered saline",
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_H",
+            "d_percent_I",
+            "d_percent_P",
+            "d_percent_T",
+            "hydrophobic_pct_x_coating_logp",
+            "isoelectric_point_x_zeta_np_mv",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "protein_mw_x_coating_mw",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log",
+            "size_tem_lat_nm_log",
+            "zeta_np_mv"
+          ]
+        }
+      },
+      "set_3": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_percent_P",
+            "d_percent_T",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c12": {
+          "n_selected": 12,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_T",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_T",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "m_fraction_csp3",
+            "m_wiener_index",
+            "molecular_weight_x_size_tem_lat_nm",
+            "molecular_weight_x_zeta_np_mv",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "gravy_x_size_tem_lat_nm",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "m_fraction_csp3",
+            "m_wiener_index",
+            "molecular_weight_x_size_tem_lat_nm",
+            "molecular_weight_x_zeta_np_mv",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "protein_mw_x_coating_mw",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        }
+      },
+      "set_4": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_instability_index",
+            "d_percent_I",
+            "d_percent_P",
+            "d_percent_S",
+            "helix_ratio_x_ph",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c12": {
+          "n_selected": 11,
+          "selected": [
+            "buffer_phosphate buffered saline",
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_I",
+            "d_percent_P",
+            "d_percent_S",
+            "helix_ratio_x_ph",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "buffer_phosphate buffered saline",
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_I",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "helix_ratio_x_ph",
+            "helix_ratio_x_size_tem_lat_nm",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "m_balaban_j",
+            "molecular_weight_x_size_tem_lat_nm",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "buffer_phosphate buffered saline",
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_net_charge_pH5.6",
+            "d_percent_A",
+            "d_percent_I",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "helix_ratio_x_ph",
+            "helix_ratio_x_size_tem_lat_nm",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "m_balaban_j",
+            "m_mol_mr",
+            "molecular_weight_x_size_tem_lat_nm",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log",
+            "zeta_np_mv"
+          ]
+        }
+      },
+      "set_5": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_instability_index",
+            "d_net_charge_pH7.4^2",
+            "d_percent_P",
+            "d_percent_T",
+            "hydrophobic_pct_x_coating_logp",
+            "m_wiener_index",
+            "molecular_weight_x_size_tem_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c12": {
+          "n_selected": 12,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_net_charge_pH7.4^2",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_T",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "m_wiener_index",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "d_coil_ratio",
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_net_charge_pH7.4^2",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_T",
+            "helix_ratio_x_size_tem_lat_nm",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "m_fraction_csp3",
+            "m_wiener_index",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "d_coil_ratio",
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_net_charge_pH7.4 d_isoelectric_point",
+            "d_net_charge_pH7.4^2",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "helix_ratio_x_size_tem_lat_nm",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "m_fraction_csp3",
+            "m_wiener_index",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log",
+            "temperature",
+            "zeta_np_mv"
+          ]
+        }
+      }
+    },
+    "source_cv": {
+      "set_1": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_instability_index",
+            "d_net_charge_pH7.4^2",
+            "d_percent_P",
+            "d_sequence_length",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c12": {
+          "n_selected": 12,
+          "selected": [
+            "d_instability_index",
+            "d_net_charge_pH7.4^2",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "d_sequence_length",
+            "hydrophobic_pct_x_coating_logp",
+            "isoelectric_point_x_size_tem_lat_nm",
+            "molecular_weight_x_size_tem_lat_nm",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "d_instability_index",
+            "d_net_charge_pH7.4^2",
+            "d_percent_A",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "d_sequence_length",
+            "gauss_protein_np_charge",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "isoelectric_point_x_size_tem_lat_nm",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "d_instability_index",
+            "d_net_charge_pH7.4^2",
+            "d_percent_A",
+            "d_percent_I",
+            "d_percent_P",
+            "d_percent_S",
+            "d_percent_T",
+            "d_sequence_length",
+            "gauss_protein_np_charge",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "isoelectric_point_x_size_tem_lat_nm",
+            "m_wiener_index",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log",
+            "temperature"
+          ]
+        }
+      },
+      "set_2": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_percent_P",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "pI_x_coating_hbd",
+            "protein_conc_mol_l_b_log10",
+            "size_dls_lat_nm"
+          ]
+        },
+        "c12": {
+          "n_selected": 12,
+          "selected": [
+            "d_coil_ratio",
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_percent_H",
+            "d_percent_P",
+            "d_percent_T",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "pI_x_coating_hbd",
+            "protein_conc_mol_l_b_log10",
+            "size_dls_lat_nm",
+            "temperature"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "d_coil_ratio",
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_percent_H",
+            "d_percent_P",
+            "d_percent_T",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "protein_conc_mol_l_b_log10",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log",
+            "temperature",
+            "zeta_np_mv"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "d_coil_ratio",
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_net_charge_pH7.4 d_isoelectric_point",
+            "d_percent_H",
+            "d_percent_P",
+            "d_percent_T",
+            "d_sequence_length",
+            "gravy_x_coating_logp",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "m_charge_variance",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "protein_conc_mol_l_b_log10",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log",
+            "temperature",
+            "zeta_np_mv"
+          ]
+        }
+      },
+      "set_3": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_percent_M",
+            "d_percent_P",
+            "d_sequence_length",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c12": {
+          "n_selected": 11,
+          "selected": [
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_percent_M",
+            "d_percent_P",
+            "d_sequence_length",
+            "gauss_protein_np_charge",
+            "hydrophobic_pct_x_coating_logp",
+            "isoelectric_point_x_size_tem_lat_nm",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_pH7.4_x_zeta_np_mv",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_I",
+            "d_percent_M",
+            "d_percent_P",
+            "d_percent_T",
+            "d_sequence_length",
+            "gauss_protein_np_charge",
+            "hydrophobic_pct_x_coating_logp",
+            "isoelectric_point_x_size_tem_lat_nm",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_pH7.4_x_zeta_np_mv",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "d_instability_index",
+            "d_kd_hydrophobicity_std",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_I",
+            "d_percent_M",
+            "d_percent_P",
+            "d_percent_T",
+            "d_sequence_length",
+            "gauss_protein_np_charge",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "hydrophobic_residue_percent_x_size_tem_lat_nm",
+            "isoelectric_point_x_size_tem_lat_nm",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_pH7.4_x_zeta_np_mv",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm",
+            "size_dls_lat_nm_log",
+            "zeta_np_mv"
+          ]
+        }
+      },
+      "set_4": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_coil_ratio",
+            "d_helix_ratio",
+            "d_percent_P",
+            "helix_ratio_x_temperature",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c12": {
+          "n_selected": 11,
+          "selected": [
+            "d_coil_ratio",
+            "d_helix_ratio",
+            "d_instability_index",
+            "d_percent_A",
+            "d_percent_P",
+            "helix_ratio_x_temperature",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "d_coil_ratio",
+            "d_helix_ratio",
+            "d_instability_index",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_I",
+            "d_percent_P",
+            "gauss_protein_np_charge",
+            "helix_ratio_x_temperature",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "protein_mw_x_coating_mw",
+            "size_dls_lat_nm_log"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "d_coil_ratio",
+            "d_helix_ratio",
+            "d_instability_index",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_A",
+            "d_percent_H",
+            "d_percent_I",
+            "d_percent_P",
+            "d_percent_T",
+            "gauss_protein_np_charge",
+            "helix_ratio_x_temperature",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "protein_mw_x_coating_mw",
+            "size_dls_lat_nm_log",
+            "zeta_np_mv"
+          ]
+        }
+      },
+      "set_5": {
+        "c08": {
+          "n_selected": 8,
+          "selected": [
+            "d_coil_ratio",
+            "d_molar_extinction_reduced",
+            "d_percent_H",
+            "helix_ratio_x_ph",
+            "helix_ratio_x_zeta_np_mv",
+            "molecular_weight_x_size_tem_lat_nm",
+            "net_charge_pH7.4_x_zeta_np_mv",
+            "pI_x_coating_hbd"
+          ]
+        },
+        "c12": {
+          "n_selected": 12,
+          "selected": [
+            "d_coil_ratio",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_E",
+            "d_percent_H",
+            "d_percent_P",
+            "helix_ratio_x_ph",
+            "helix_ratio_x_zeta_np_mv",
+            "molecular_weight_x_size_tem_lat_nm",
+            "molecular_weight_x_zeta_np_mv",
+            "net_charge_pH7.4_x_zeta_np_mv",
+            "pI_x_coating_hbd"
+          ]
+        },
+        "c16": {
+          "n_selected": 16,
+          "selected": [
+            "d_coil_ratio",
+            "d_instability_index",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_percent_H",
+            "d_percent_P",
+            "helix_ratio_x_ph",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "m_wiener_index",
+            "molecular_weight_x_size_tem_lat_nm",
+            "molecular_weight_x_zeta_np_mv",
+            "net_charge_pH7.4_x_zeta_np_mv",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "temperature"
+          ]
+        },
+        "c20": {
+          "n_selected": 20,
+          "selected": [
+            "d_coil_ratio",
+            "d_instability_index",
+            "d_molar_extinction_oxidized",
+            "d_molar_extinction_reduced",
+            "d_net_charge_pH7.4^2",
+            "d_percent_E",
+            "d_percent_H",
+            "d_percent_P",
+            "helix_ratio_x_ph",
+            "helix_ratio_x_zeta_np_mv",
+            "hydrophobic_pct_x_coating_logp",
+            "m_num_nitrogens",
+            "m_wiener_index",
+            "molecular_weight_x_size_tem_lat_nm",
+            "molecular_weight_x_zeta_np_mv",
+            "net_charge_pH7.4_x_zeta_np_mv",
+            "net_charge_x_coating_tpsa",
+            "pI_x_coating_hbd",
+            "size_dls_lat_nm",
+            "temperature"
+          ]
+        }
+      }
+    }
+  }
+}

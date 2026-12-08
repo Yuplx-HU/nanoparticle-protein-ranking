@@ -1,0 +1,15 @@
+﻿paper,np_core,np_shape,surface_modification,surface_smiles,surface_smiles_type,size_tem_lat_nm,size_tem_lon_nm,temperature,ph,buffer,buffer_concentration,protein_name,protein_uniprot_id,protein_conc_mol_l,kb_m1,hill_coeff,deltaG,binding_calc_model,quenching_model,binding_measurement_technique
+10.1021/la402920f,gold,sphere,PAA,C=CC(=O)O,monomer,21.5,21.5,298,7,water,,bovine serum albumin,P02769,6.6e-7,3.0e9,0.93,-54.06527423,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,sphere,PAH,Cl.NCC=C,monomer,21.5,21.5,298,7,water,,bovine serum albumin,P02769,6.6e-7,1.71e10,0.57,-58.37740449,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,sphere,mPEG,C1CO1,monomer,21.5,21.5,298,7,water,,bovine serum albumin,P02769,6.6e-7,2.8e9,1.36,-53.89433942,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,PAA,C=CC(=O)O,monomer,15.9,54,298,7,water,,bovine serum albumin,P02769,6.6e-7,9.5e9,1.28,-56.92112071,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,PAH,Cl.NCC=C,monomer,15.9,54,298,7,water,,bovine serum albumin,P02769,6.6e-7,1.48e10,1.18,-58.01951604,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,mPEG,C1CO1,monomer,15.9,54,298,7,water,,bovine serum albumin,P02769,6.6e-7,5.1e9,1.34,-55.37994393,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,PAA,C=CC(=O)O,monomer,21.1,342,298,7,water,,bovine serum albumin,P02769,6.6e-7,1.22e10,1.11,-57.54087086,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,PAH,Cl.NCC=C,monomer,21.1,342,298,7,water,,bovine serum albumin,P02769,6.6e-7,2.75e10,0.72,-59.55451763,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,mPEG,C1CO1,monomer,21.1,342,298,7,water,,bovine serum albumin,P02769,6.6e-7,8.2e9,1.16,-56.55652705,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,PAA,C=CC(=O)O,monomer,15.9,54,298,7,MOPS,0.005,bovine serum albumin,P02769,6.6e-7,9.7e9,,-56.97273866,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,PAH,Cl.NCC=C,monomer,15.9,54,298,7,MOPS,0.005,bovine serum albumin,P02769,6.6e-7,2.40e10,,-59.21724037,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,mPEG,C1CO1,monomer,15.9,54,298,7,MOPS,0.005,bovine serum albumin,P02769,6.6e-7,1.39e10,,-57.86407728,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,PAA,C=CC(=O)O,monomer,15.9,54,298,7,MOPS,0.005,bovine serum albumin,P02769,,7.93e4,2.29,-27.9494734,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching
+10.1021/la402920f,gold,rod,mPEG,C1CO1,monomer,15.9,54,298,7,MOPS,0.005,bovine serum albumin,P02769,,1.53e4,2.19,-23.87291285,Hill / double-logarithmic equation,Stern-Volmer,fluorescence_quenching

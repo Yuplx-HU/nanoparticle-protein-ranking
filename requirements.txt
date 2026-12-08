@@ -1,0 +1,45 @@
+# Shared runtime for the skills, servers and workspace pipelines.
+# Python 3.11. Install: pip install -r requirements.txt
+#
+# RDKit, Mordred and Biopython are easiest to install from conda-forge:
+#   conda install -c conda-forge rdkit mordred biopython
+# The versions below are the known-working baseline for the migrated workspace.
+
+# --- core data and modelling
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+xgboost==2.1.3
+lightgbm==4.5.0
+joblib==1.6.0
+openpyxl==3.1.5
+
+# --- feature generation
+rdkit==2024.3.5
+biopython==1.84
+mordred
+# gor4  # optional: GOR4 secondary-structure descriptors; PyPI is source-only and
+         # needs MSVC Build Tools on Windows. The cached descriptors in the
+         # workspace do not require it; install it only when recomputing them.
+requests
+miceforest==6.0.3
+umap-learn==0.5.6
+tqdm
+
+# --- hyperparameter search, explanation and plotting
+optuna==3.6.1
+scikit-optimize
+boruta
+shap==0.46.0
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# --- zero-shot tabular model
+torch==2.5.1
+tabpfn==2.1.2
+
+# --- gateway and server utilities
+mcp[cli]<2
+pyyaml
+python-dotenv

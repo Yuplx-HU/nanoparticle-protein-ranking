@@ -1,0 +1,154 @@
+{
+  "cond": "c08",
+  "split": "source_cv",
+  "set": "set_4",
+  "model": "xgb_noimp",
+  "search": "grid",
+  "trials": 30,
+  "features": [
+    "d_coil_ratio",
+    "d_helix_ratio",
+    "d_percent_P",
+    "helix_ratio_x_temperature",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "pI_x_coating_hbd",
+    "size_dls_lat_nm_log"
+  ],
+  "best_params": {
+    "colsample_bytree": 0.7,
+    "gamma": 2.5,
+    "learning_rate": 0.00547723,
+    "max_depth": 2,
+    "max_leaves": 79,
+    "min_child_weight": 10,
+    "n_estimators": 625,
+    "reg_alpha": 0.03162278,
+    "reg_lambda": 0.03162278,
+    "subsample": 0.7
+  },
+  "param_rule": "并列 2 组，取 val 最高",
+  "per_fold": [
+    {
+      "fold": 1,
+      "best_params": {
+        "colsample_bytree": 0.7,
+        "gamma": 2.5,
+        "learning_rate": 0.00547723,
+        "max_depth": 2,
+        "max_leaves": 79,
+        "min_child_weight": 10,
+        "n_estimators": 625,
+        "reg_alpha": 0.03162278,
+        "reg_lambda": 0.03162278,
+        "subsample": 0.7
+      },
+      "val_auc": 0.8163636363636365
+    },
+    {
+      "fold": 2,
+      "best_params": {
+        "colsample_bytree": 0.7,
+        "gamma": 2.5,
+        "learning_rate": 0.00547723,
+        "max_depth": 2,
+        "max_leaves": 79,
+        "min_child_weight": 10,
+        "n_estimators": 625,
+        "reg_alpha": 0.03162278,
+        "reg_lambda": 0.03162278,
+        "subsample": 0.7
+      },
+      "val_auc": 0.7036168132942325
+    },
+    {
+      "fold": 3,
+      "best_params": {
+        "colsample_bytree": 0.7,
+        "gamma": 2.5,
+        "learning_rate": 0.3,
+        "max_depth": 2,
+        "max_leaves": 79,
+        "min_child_weight": 10,
+        "n_estimators": 1200,
+        "reg_alpha": 0.03162278,
+        "reg_lambda": 0.03162278,
+        "subsample": 0.7
+      },
+      "val_auc": 0.8038871286219406
+    },
+    {
+      "fold": 4,
+      "best_params": {
+        "colsample_bytree": 0.7,
+        "gamma": 2.5,
+        "learning_rate": 0.3,
+        "max_depth": 2,
+        "max_leaves": 79,
+        "min_child_weight": 10,
+        "n_estimators": 1200,
+        "reg_alpha": 0.03162278,
+        "reg_lambda": 0.03162278,
+        "subsample": 0.7
+      },
+      "val_auc": 0.7676344282516333
+    },
+    {
+      "fold": 5,
+      "best_params": {
+        "colsample_bytree": 0.7,
+        "gamma": 2.5,
+        "learning_rate": 0.3,
+        "max_depth": 2,
+        "max_leaves": 79,
+        "min_child_weight": 10,
+        "n_estimators": 625,
+        "reg_alpha": 0.03162278,
+        "reg_lambda": 0.03162278,
+        "subsample": 0.7
+      },
+      "val_auc": 0.8394399013202979
+    }
+  ],
+  "clf": {
+    "acc": 0.5072463768115942,
+    "prec": 0.7142857142857143,
+    "rec": 0.3488372093023256,
+    "f1w": 0.4958015080297689,
+    "f1m": 0.5046452702702703,
+    "mcc": 0.1243434071559219,
+    "auc": 0.6797853309481217
+  },
+  "rank": {
+    "top1": 0.5227272727272727,
+    "down1": 0.5909090909090909,
+    "kendall_b": 0.22384638301140278,
+    "spearman_rho": 0.24557748307588512,
+    "bt_top1": 0.5227272727272727,
+    "bt_down1": 0.5227272727272727,
+    "bt_kendall_b": 0.17009301092799117,
+    "bt_spearman_rho": 0.17020867021186611,
+    "n_batch": 44,
+    "random_top1": 0.46590909090909083,
+    "top1_n2": 0.5945945945945946,
+    "down1_n2": 0.5945945945945946,
+    "kendall_b_n2": 0.1891891891891892,
+    "spearman_rho_n2": 0.1891891891891892,
+    "bt_top1_n2": 0.5945945945945946,
+    "bt_down1_n2": 0.5945945945945946,
+    "bt_kendall_b_n2": 0.1891891891891892,
+    "bt_spearman_rho_n2": 0.1891891891891892,
+    "n_batch_n2": 37,
+    "random_top1_n2": 0.5,
+    "top1_n3": 0.14285714285714285,
+    "down1_n3": 0.5714285714285714,
+    "kendall_b_n3": 0.407034407500246,
+    "spearman_rho_n3": 0.5436298936198495,
+    "bt_top1_n3": 0.14285714285714285,
+    "bt_down1_n3": 0.14285714285714285,
+    "bt_kendall_b_n3": 0.06915606869023022,
+    "bt_spearman_rho_n3": 0.06988306990315832,
+    "n_batch_n3": 7,
+    "random_top1_n3": 0.2857142857142857
+  }
+}

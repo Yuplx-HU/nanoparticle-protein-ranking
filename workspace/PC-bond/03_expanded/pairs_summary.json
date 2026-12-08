@@ -1,0 +1,16 @@
+{
+  "n_pairs": 347,
+  "n_protein_desc_diffed": 47,
+  "concentration_transform": "log10 difference (log10(a) - log10(b) = log10(a/b))",
+  "n_molecule_desc_passthrough": 43,
+  "n_context_passthrough": 21,
+  "n_columns_total": 124,
+  "dropped_duplicate": "kd_hydrophobicity_mean",
+  "zero_variance_molecule_dropped": [],
+  "leak_columns_absent": [
+    "kb",
+    "kb_m1",
+    "logKb"
+  ],
+  "y_mean": 0.5100864553314121
+}

@@ -1,0 +1,3073 @@
+{
+ "meta": {
+  "n_rows_train": 264,
+  "n_pair_table_columns": 47,
+  "n_matrix_columns": 124,
+  "n_added_before_matrix": 93,
+  "n_removed_before_matrix": 17,
+  "n_identifier_columns": 8,
+  "missing_cut": 0.6,
+  "constant_rule": "non-missing unique values <= 1",
+  "n_spec_rules": 37,
+  "transform_kept": 105,
+  "transform_constructed": 152,
+  "n_numeric_ranked": 144,
+  "n_unscored_categorical": 8,
+  "n_selected": 16,
+  "n_selected_carried": 11,
+  "n_selected_engineered": 5,
+  "main_tier": "c16"
+ },
+ "tiers": {
+  "c08": {
+   "params": {
+    "top_k": 20,
+    "votes": 3,
+    "mean_rank_max": 8,
+    "max_features": 8
+   },
+   "n_selected": 8,
+   "n_hit": 15,
+   "selected": [
+    "d_instability_index",
+    "d_molar_extinction_oxidized",
+    "d_molar_extinction_reduced",
+    "d_percent_P",
+    "helix_ratio_x_zeta_np_mv",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "size_dls_lat_nm_log"
+   ]
+  },
+  "c12": {
+   "params": {
+    "top_k": 20,
+    "votes": 3,
+    "mean_rank_max": 15,
+    "max_features": 12
+   },
+   "n_selected": 12,
+   "n_hit": 15,
+   "selected": [
+    "d_instability_index",
+    "d_molar_extinction_oxidized",
+    "d_molar_extinction_reduced",
+    "d_percent_P",
+    "d_percent_S",
+    "d_sequence_length",
+    "helix_ratio_x_zeta_np_mv",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "protein_conc_mol_l_b_log10",
+    "size_dls_lat_nm",
+    "size_dls_lat_nm_log"
+   ]
+  },
+  "c16": {
+   "params": {
+    "top_k": 25,
+    "votes": 2,
+    "mean_rank_max": 20,
+    "max_features": 16
+   },
+   "n_selected": 16,
+   "n_hit": 54,
+   "selected": [
+    "d_instability_index",
+    "d_kd_hydrophobicity_std",
+    "d_molar_extinction_oxidized",
+    "d_molar_extinction_reduced",
+    "d_percent_A",
+    "d_percent_P",
+    "d_percent_S",
+    "d_percent_T",
+    "d_sequence_length",
+    "helix_ratio_x_zeta_np_mv",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "net_charge_x_coating_tpsa",
+    "protein_conc_mol_l_b_log10",
+    "size_dls_lat_nm",
+    "size_dls_lat_nm_log"
+   ]
+  },
+  "c20": {
+   "params": {
+    "top_k": 25,
+    "votes": 2,
+    "mean_rank_max": 25,
+    "max_features": 20
+   },
+   "n_selected": 20,
+   "n_hit": 54,
+   "selected": [
+    "d_instability_index",
+    "d_kd_hydrophobicity_std",
+    "d_molar_extinction_oxidized",
+    "d_molar_extinction_reduced",
+    "d_percent_A",
+    "d_percent_P",
+    "d_percent_S",
+    "d_percent_T",
+    "d_sequence_length",
+    "gravy_x_size_tem_lat_nm",
+    "helix_ratio_x_zeta_np_mv",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "net_charge_pH7.4_x_zeta_np_mv",
+    "net_charge_x_coating_tpsa",
+    "protein_conc_mol_l_b_log10",
+    "size_dls_lat_nm",
+    "size_dls_lat_nm_log",
+    "size_tem_lat_nm",
+    "zeta_np_mv"
+   ]
+  }
+ },
+ "tier_order": [
+  "c08",
+  "c12",
+  "c16",
+  "c20"
+ ],
+ "funnel": [
+  {
+   "stage": "Pair table",
+   "n": 47,
+   "note": "00_raw/pairs.csv"
+  },
+  {
+   "stage": "Pair-level matrix",
+   "n": 124,
+   "note": "+ 93 descriptors, − 17 target and identity columns"
+  },
+  {
+   "stage": "Biological features",
+   "n": 116,
+   "note": "drop 8 identity, group and target columns"
+  },
+  {
+   "stage": "After missingness filter",
+   "n": 114,
+   "note": "drop 2 columns > 60% missing"
+  },
+  {
+   "stage": "After constant filter",
+   "n": 105,
+   "note": "drop 9 single-valued columns"
+  },
+  {
+   "stage": "Candidate pool",
+   "n": 152,
+   "note": "+ 47 constructed features"
+  },
+  {
+   "stage": "Ranked by screeners",
+   "n": 144,
+   "note": "8 categorical columns carry no rank"
+  },
+  {
+   "stage": "Selected subset",
+   "n": 16,
+   "note": "consensus, {'top_k': 25, 'votes': 2, 'mean_rank_max': 20, 'max_features': 16}"
+  }
+ ],
+ "missing": [
+  {
+   "col": "lspr_peak_lon_nm",
+   "rate": 1.0,
+   "dropped": true,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "lspr_peak_lat_nm",
+   "rate": 0.8939393939393939,
+   "dropped": true,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "itc_instrument",
+   "rate": 0.5984848484848485,
+   "dropped": false,
+   "constant": true,
+   "selected": false
+  },
+  {
+   "col": "size_dls_lat_nm",
+   "rate": 0.5378787878787878,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "incubation_time",
+   "rate": 0.5378787878787878,
+   "dropped": false,
+   "constant": true,
+   "selected": false
+  },
+  {
+   "col": "zeta_np_mv",
+   "rate": 0.5227272727272727,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "thermodynamic_calc_equation",
+   "rate": 0.5227272727272727,
+   "dropped": false,
+   "constant": true,
+   "selected": false
+  },
+  {
+   "col": "uv_vis_instrument",
+   "rate": 0.5227272727272727,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "binding_measurement_technique",
+   "rate": 0.4621212121212121,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "protein_conc_mol_l_a_log10",
+   "rate": 0.21212121212121213,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "protein_conc_mol_l_b_log10",
+   "rate": 0.21212121212121213,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_protein_conc_log10",
+   "rate": 0.21212121212121213,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "protein_conc_mol_l_a",
+   "rate": 0.21212121212121213,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "protein_conc_mol_l_b",
+   "rate": 0.21212121212121213,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "fluorimeter_instrument",
+   "rate": 0.125,
+   "dropped": false,
+   "constant": true,
+   "selected": false
+  },
+  {
+   "col": "zeta_instrument",
+   "rate": 0.12121212121212122,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "tem_instrument",
+   "rate": 0.12121212121212122,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_sequence_length",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_molecular_weight",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_isoelectric_point",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_instability_index",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_aromaticity",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_gravy",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_net_charge_pH7.4",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_net_charge_pH5.6",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_net_charge_pH2.0",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_charge_density_pH7.4",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_charge_density_pH5.6",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_charge_density_pH2.0",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_molar_extinction_reduced",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_molar_extinction_oxidized",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_flexibility_mean",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_flexibility_std",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_group_hydrophobic_percent",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_group_positive_percent",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_group_negative_percent",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_kd_hydrophobicity_std",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_hydrophobic_residue_percent",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_hydrophilic_residue_percent",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_hw_hydrophilicity_mean",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_hw_hydrophilicity_std",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_helix_ratio",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_strand_ratio",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_coil_ratio",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_A",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_percent_C",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_D",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_E",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_F",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_G",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_H",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_I",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_K",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_L",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_M",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_N",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_P",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_percent_Q",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_R",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_S",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_percent_T",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": true
+  },
+  {
+   "col": "d_percent_V",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_W",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "d_percent_Y",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_mol_weight",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_logp",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_mol_mr",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_tpsa",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_esol_logs",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_h_bond_donors",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_h_bond_acceptors",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_heteroatoms",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_heavy_atoms",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_valence_electrons",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_halogens",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": true,
+   "selected": false
+  },
+  {
+   "col": "m_num_sp2_carbons",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_sp3_carbons",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_aromatic_carbons",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_nitrogens",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_oxygens",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_sulfurs",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": true,
+   "selected": false
+  },
+  {
+   "col": "m_num_rotatable_bonds",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_aromatic_bonds",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_rings_total",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_aromatic_rings",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_aliphatic_rings",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": true,
+   "selected": false
+  },
+  {
+   "col": "m_num_aromatic_heterocycles",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_num_saturated_rings",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": true,
+   "selected": false
+  },
+  {
+   "col": "m_aromatic_ring_ratio",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_fraction_csp3",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_fraction_csp2",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_balaban_j",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_bertz_ct",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_wiener_index",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_zagreb1",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_zagreb2",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_max_partial_charge",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_min_partial_charge",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_charge_variance",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_formal_charge",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_qed",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_lipinski_violations",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_veber_compliance",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_ghose_violations",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_h_bond_donor_density",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_h_bond_acceptor_density",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "m_aromatic_carbon_density",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "np_core",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "np_shape",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": true,
+   "selected": false
+  },
+  {
+   "col": "size_tem_lat_nm",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "size_tem_lon_nm",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "surface_smiles_type",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "buffer",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "ph",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "temperature",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  },
+  {
+   "col": "binding_calc_model",
+   "rate": 0.0,
+   "dropped": false,
+   "constant": false,
+   "selected": false
+  }
+ ],
+ "construct": {
+  "One-hot encoding": 5,
+  "Log transform": 3,
+  "Polynomial (2nd order)": 9,
+  "Pairwise interaction": 29,
+  "Gaussian kernel": 1
+ },
+ "constant_columns": {
+  "m_num_halogens": "0",
+  "m_num_sulfurs": "0",
+  "m_num_aliphatic_rings": "0",
+  "m_num_saturated_rings": "0",
+  "np_shape": "sphere",
+  "incubation_time": "0.5",
+  "thermodynamic_calc_equation": "van't Hoff",
+  "fluorimeter_instrument": "Agilent Cary Eclipse",
+  "itc_instrument": "Malvern MicroCal ITC-200"
+ },
+ "dropped_missing_columns": [
+  "lspr_peak_lat_nm",
+  "lspr_peak_lon_nm"
+ ],
+ "consensus": [
+  {
+   "feature": "d_percent_P",
+   "votes": 4,
+   "mean_rank": 4.5,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 2.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 4.0,
+    "XGBoost": 9.0
+   },
+   "family": "Protein physicochemistry",
+   "first_tier": "c08"
+  },
+  {
+   "feature": "molecular_weight_x_size_tem_lat_nm",
+   "votes": 4,
+   "mean_rank": 5.0,
+   "selected": true,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 6.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 1.0,
+    "XGBoost": 11.0
+   },
+   "family": "Protein–nanoparticle interaction",
+   "first_tier": "c08"
+  },
+  {
+   "feature": "d_instability_index",
+   "votes": 4,
+   "mean_rank": 6.0,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 1.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 6.0,
+    "XGBoost": 16.0
+   },
+   "family": "Protein physicochemistry",
+   "first_tier": "c08"
+  },
+  {
+   "feature": "size_dls_lat_nm_log",
+   "votes": 4,
+   "mean_rank": 10.5,
+   "selected": true,
+   "origin": "Engineered",
+   "kind": "Log transform",
+   "ranks": {
+    "Lasso": 12.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 7.0,
+    "XGBoost": 22.0
+   },
+   "family": "Hydrodynamic size",
+   "first_tier": "c08"
+  },
+  {
+   "feature": "d_molar_extinction_oxidized",
+   "votes": 3,
+   "mean_rank": 10.75,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 36.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 3.0,
+    "XGBoost": 2.0
+   },
+   "family": "Protein physicochemistry",
+   "first_tier": "c08"
+  },
+  {
+   "feature": "d_molar_extinction_reduced",
+   "votes": 3,
+   "mean_rank": 13.0,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 35.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 12.0,
+    "XGBoost": 3.0
+   },
+   "family": "Protein physicochemistry",
+   "first_tier": "c08"
+  },
+  {
+   "feature": "helix_ratio_x_zeta_np_mv",
+   "votes": 3,
+   "mean_rank": 13.25,
+   "selected": true,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 7.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 2.0,
+    "XGBoost": 37.0
+   },
+   "family": "Protein–nanoparticle interaction",
+   "first_tier": "c08"
+  },
+  {
+   "feature": "hydrophobic_pct_x_coating_logp",
+   "votes": 3,
+   "mean_rank": 15.25,
+   "selected": true,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 3.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 18.0,
+    "XGBoost": 34.0
+   },
+   "family": "Protein–nanoparticle interaction",
+   "first_tier": "c08"
+  },
+  {
+   "feature": "d_sequence_length",
+   "votes": 3,
+   "mean_rank": 16.5,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 41.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 15.0,
+    "XGBoost": 7.0
+   },
+   "family": "Protein physicochemistry",
+   "first_tier": "c12"
+  },
+  {
+   "feature": "size_dls_lat_nm",
+   "votes": 3,
+   "mean_rank": 16.75,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 38.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 11.0,
+    "XGBoost": 17.0
+   },
+   "family": "Hydrodynamic size",
+   "first_tier": "c12"
+  },
+  {
+   "feature": "d_percent_S",
+   "votes": 3,
+   "mean_rank": 18.5,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 9.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 51.0,
+    "XGBoost": 12.0
+   },
+   "family": "Protein physicochemistry",
+   "first_tier": "c12"
+  },
+  {
+   "feature": "protein_conc_mol_l_b_log10",
+   "votes": 3,
+   "mean_rank": 18.5,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 14.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 50.0,
+    "XGBoost": 8.0
+   },
+   "family": "Protein concentration",
+   "first_tier": "c12"
+  },
+  {
+   "feature": "d_percent_T",
+   "votes": 3,
+   "mean_rank": 20.0,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 13.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 40.0,
+    "XGBoost": 24.0
+   },
+   "family": "Protein physicochemistry",
+   "first_tier": "c16"
+  },
+  {
+   "feature": "d_percent_A",
+   "votes": 3,
+   "mean_rank": 24.25,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 82.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 10.0,
+    "XGBoost": 1.0
+   },
+   "family": "Protein physicochemistry",
+   "first_tier": "c16"
+  },
+  {
+   "feature": "net_charge_x_coating_tpsa",
+   "votes": 3,
+   "mean_rank": 28.0,
+   "selected": true,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 65.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 17.0,
+    "XGBoost": 23.0
+   },
+   "family": "Protein–nanoparticle interaction",
+   "first_tier": "c16"
+  },
+  {
+   "feature": "d_kd_hydrophobicity_std",
+   "votes": 3,
+   "mean_rank": 32.0,
+   "selected": true,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 19.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 90.0,
+    "XGBoost": 15.0
+   },
+   "family": "Protein physicochemistry",
+   "first_tier": "c16"
+  },
+  {
+   "feature": "net_charge_pH7.4_x_zeta_np_mv",
+   "votes": 3,
+   "mean_rank": 40.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 135.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 13.0,
+    "XGBoost": 10.0
+   }
+  },
+  {
+   "feature": "zeta_np_mv",
+   "votes": 2,
+   "mean_rank": 21.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 17.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 32.0,
+    "XGBoost": 28.0
+   }
+  },
+  {
+   "feature": "gravy_x_size_tem_lat_nm",
+   "votes": 2,
+   "mean_rank": 21.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 32.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 23.0,
+    "XGBoost": 30.0
+   }
+  },
+  {
+   "feature": "size_tem_lat_nm",
+   "votes": 2,
+   "mean_rank": 22.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 22.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 36.0,
+    "XGBoost": 31.0
+   }
+  },
+  {
+   "feature": "size_tem_lon_nm",
+   "votes": 2,
+   "mean_rank": 22.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 29.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 24.0,
+    "XGBoost": 36.0
+   }
+  },
+  {
+   "feature": "d_percent_I",
+   "votes": 2,
+   "mean_rank": 23.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 26.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 52.0,
+    "XGBoost": 14.0
+   }
+  },
+  {
+   "feature": "helix_ratio_x_size_tem_lat_nm",
+   "votes": 2,
+   "mean_rank": 24.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 25.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 27.0,
+    "XGBoost": 43.0
+   }
+  },
+  {
+   "feature": "hydrophobic_residue_percent_x_size_tem_lat_nm",
+   "votes": 2,
+   "mean_rank": 26.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 53.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 9.0,
+    "XGBoost": 41.0
+   }
+  },
+  {
+   "feature": "pI_x_coating_hbd",
+   "votes": 2,
+   "mean_rank": 26.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 50.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 30.0,
+    "XGBoost": 25.0
+   }
+  },
+  {
+   "feature": "isoelectric_point_x_temperature",
+   "votes": 2,
+   "mean_rank": 27.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 43.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 25.0,
+    "XGBoost": 39.0
+   }
+  },
+  {
+   "feature": "protein_conc_mol_l_a_log10",
+   "votes": 2,
+   "mean_rank": 29.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 30.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 66.0,
+    "XGBoost": 18.0
+   }
+  },
+  {
+   "feature": "molecular_weight_x_temperature",
+   "votes": 2,
+   "mean_rank": 30.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 49.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 5.0,
+    "XGBoost": 67.0
+   }
+  },
+  {
+   "feature": "d_net_charge_pH7.4",
+   "votes": 2,
+   "mean_rank": 31.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 68.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 47.0,
+    "XGBoost": 4.0
+   }
+  },
+  {
+   "feature": "net_charge_pH7.4_x_temperature",
+   "votes": 2,
+   "mean_rank": 31.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 56.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 22.0,
+    "XGBoost": 47.0
+   }
+  },
+  {
+   "feature": "gauss_protein_np_charge",
+   "votes": 2,
+   "mean_rank": 31.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Gaussian kernel",
+   "ranks": {
+    "Lasso": 54.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 21.0,
+    "XGBoost": 50.0
+   }
+  },
+  {
+   "feature": "temperature",
+   "votes": 2,
+   "mean_rank": 32.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 23.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 44.0,
+    "XGBoost": 56.0
+   }
+  },
+  {
+   "feature": "m_num_h_bond_donors",
+   "votes": 2,
+   "mean_rank": 33.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 15.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 58.0,
+    "XGBoost": 54.0
+   }
+  },
+  {
+   "feature": "d_net_charge_pH7.4 d_isoelectric_point",
+   "votes": 2,
+   "mean_rank": 34.25,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Polynomial (2nd order)",
+   "ranks": {
+    "Lasso": 5.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 70.0,
+    "XGBoost": 61.0
+   }
+  },
+  {
+   "feature": "d_coil_ratio",
+   "votes": 2,
+   "mean_rank": 35.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 20.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 68.0,
+    "XGBoost": 49.0
+   }
+  },
+  {
+   "feature": "molecular_weight_x_zeta_np_mv",
+   "votes": 2,
+   "mean_rank": 36.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 64.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 14.0,
+    "XGBoost": 68.0
+   }
+  },
+  {
+   "feature": "d_percent_M",
+   "votes": 2,
+   "mean_rank": 38.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 89.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 49.0,
+    "XGBoost": 6.0
+   }
+  },
+  {
+   "feature": "d_charge_density_pH5.6",
+   "votes": 2,
+   "mean_rank": 39.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 18.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 48.0,
+    "XGBoost": 87.0
+   }
+  },
+  {
+   "feature": "d_percent_K",
+   "votes": 2,
+   "mean_rank": 40.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 37.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 98.0,
+    "XGBoost": 20.0
+   }
+  },
+  {
+   "feature": "d_strand_ratio",
+   "votes": 2,
+   "mean_rank": 41.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 81.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 65.0,
+    "XGBoost": 13.0
+   }
+  },
+  {
+   "feature": "d_net_charge_pH5.6",
+   "votes": 2,
+   "mean_rank": 41.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 69.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 84.0,
+    "XGBoost": 5.0
+   }
+  },
+  {
+   "feature": "m_min_partial_charge",
+   "votes": 2,
+   "mean_rank": 41.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 16.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 89.0,
+    "XGBoost": 52.0
+   }
+  },
+  {
+   "feature": "d_charge_density_pH2.0",
+   "votes": 2,
+   "mean_rank": 44.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 8.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 85.0,
+    "XGBoost": 78.0
+   }
+  },
+  {
+   "feature": "d_gravy d_isoelectric_point",
+   "votes": 2,
+   "mean_rank": 45.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Polynomial (2nd order)",
+   "ranks": {
+    "Lasso": 24.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 71.0,
+    "XGBoost": 82.0
+   }
+  },
+  {
+   "feature": "buffer_phosphate buffer",
+   "votes": 2,
+   "mean_rank": 47.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "One-hot encoding",
+   "ranks": {
+    "Lasso": 42.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 121.0,
+    "XGBoost": 21.0
+   }
+  },
+  {
+   "feature": "molecular_weight_x_ph",
+   "votes": 2,
+   "mean_rank": 50.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 34.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 20.0,
+    "XGBoost": 143.0
+   }
+  },
+  {
+   "feature": "helix_ratio_x_temperature",
+   "votes": 2,
+   "mean_rank": 51.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 142.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 8.0,
+    "XGBoost": 46.0
+   }
+  },
+  {
+   "feature": "gravy_x_coating_logp",
+   "votes": 2,
+   "mean_rank": 51.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 143.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 41.0,
+    "XGBoost": 19.0
+   }
+  },
+  {
+   "feature": "protein_mw_x_coating_mw",
+   "votes": 2,
+   "mean_rank": 51.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 144.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 16.0,
+    "XGBoost": 40.0
+   }
+  },
+  {
+   "feature": "net_charge_pH7.4_x_size_tem_lat_nm",
+   "votes": 2,
+   "mean_rank": 55.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 136.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 19.0,
+    "XGBoost": 57.0
+   }
+  },
+  {
+   "feature": "m_qed",
+   "votes": 2,
+   "mean_rank": 56.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 21.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 81.0,
+    "XGBoost": 123.0
+   }
+  },
+  {
+   "feature": "m_lipinski_violations",
+   "votes": 2,
+   "mean_rank": 64.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 4.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 125.0,
+    "XGBoost": 124.0
+   }
+  },
+  {
+   "feature": "buffer_phosphate buffered saline",
+   "votes": 2,
+   "mean_rank": 70.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "One-hot encoding",
+   "ranks": {
+    "Lasso": 11.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 127.0,
+    "XGBoost": 133.0
+   }
+  },
+  {
+   "feature": "np_core_silver",
+   "votes": 2,
+   "mean_rank": 70.25,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "One-hot encoding",
+   "ranks": {
+    "Lasso": 10.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 131.0,
+    "XGBoost": 131.0
+   }
+  },
+  {
+   "feature": "isoelectric_point_x_zeta_np_mv",
+   "votes": 1,
+   "mean_rank": 27.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 40.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 34.0,
+    "XGBoost": 33.0
+   }
+  },
+  {
+   "feature": "isoelectric_point_x_size_tem_lat_nm",
+   "votes": 1,
+   "mean_rank": 30.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 33.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 28.0,
+    "XGBoost": 55.0
+   }
+  },
+  {
+   "feature": "gravy_x_zeta_np_mv",
+   "votes": 1,
+   "mean_rank": 30.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 48.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 39.0,
+    "XGBoost": 35.0
+   }
+  },
+  {
+   "feature": "d_aromaticity",
+   "votes": 1,
+   "mean_rank": 37.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 58.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 57.0,
+    "XGBoost": 26.0
+   }
+  },
+  {
+   "feature": "d_molecular_weight",
+   "votes": 1,
+   "mean_rank": 41.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 44.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 35.0,
+    "XGBoost": 83.0
+   }
+  },
+  {
+   "feature": "d_percent_H",
+   "votes": 1,
+   "mean_rank": 47.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 55.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 69.0,
+    "XGBoost": 64.0
+   }
+  },
+  {
+   "feature": "protein_conc_mol_l_a",
+   "votes": 1,
+   "mean_rank": 47.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 27.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 67.0,
+    "XGBoost": 95.0
+   }
+  },
+  {
+   "feature": "d_protein_conc_log10",
+   "votes": 1,
+   "mean_rank": 48.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 45.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 92.0,
+    "XGBoost": 53.0
+   }
+  },
+  {
+   "feature": "m_mol_weight",
+   "votes": 1,
+   "mean_rank": 49.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 97.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 61.0,
+    "XGBoost": 32.0
+   }
+  },
+  {
+   "feature": "d_helix_ratio",
+   "votes": 1,
+   "mean_rank": 49.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 59.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 46.0,
+    "XGBoost": 90.0
+   }
+  },
+  {
+   "feature": "d_flexibility_mean",
+   "votes": 1,
+   "mean_rank": 49.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 72.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 78.0,
+    "XGBoost": 42.0
+   }
+  },
+  {
+   "feature": "m_balaban_j",
+   "votes": 1,
+   "mean_rank": 49.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 114.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 53.0,
+    "XGBoost": 27.0
+   }
+  },
+  {
+   "feature": "ph",
+   "votes": 1,
+   "mean_rank": 50.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 31.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 126.0,
+    "XGBoost": 44.0
+   }
+  },
+  {
+   "feature": "size_tem_lon_nm_log",
+   "votes": 1,
+   "mean_rank": 52.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Log transform",
+   "ranks": {
+    "Lasso": 47.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 26.0,
+    "XGBoost": 135.0
+   }
+  },
+  {
+   "feature": "d_percent_V",
+   "votes": 1,
+   "mean_rank": 53.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 93.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 76.0,
+    "XGBoost": 38.0
+   }
+  },
+  {
+   "feature": "size_tem_lat_nm_log",
+   "votes": 1,
+   "mean_rank": 55.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Log transform",
+   "ranks": {
+    "Lasso": 46.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 37.0,
+    "XGBoost": 134.0
+   }
+  },
+  {
+   "feature": "d_isoelectric_point^2",
+   "votes": 1,
+   "mean_rank": 55.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Polynomial (2nd order)",
+   "ranks": {
+    "Lasso": 39.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 101.0,
+    "XGBoost": 76.0
+   }
+  },
+  {
+   "feature": "m_h_bond_donor_density",
+   "votes": 1,
+   "mean_rank": 55.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 28.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 63.0,
+    "XGBoost": 127.0
+   }
+  },
+  {
+   "feature": "d_percent_G",
+   "votes": 1,
+   "mean_rank": 56.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 87.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 104.0,
+    "XGBoost": 29.0
+   }
+  },
+  {
+   "feature": "hydrophobic_residue_percent_x_temperature",
+   "votes": 1,
+   "mean_rank": 56.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 141.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 29.0,
+    "XGBoost": 48.0
+   }
+  },
+  {
+   "feature": "d_isoelectric_point",
+   "votes": 1,
+   "mean_rank": 57.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 66.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 73.0,
+    "XGBoost": 84.0
+   }
+  },
+  {
+   "feature": "m_num_heteroatoms",
+   "votes": 1,
+   "mean_rank": 57.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 52.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 77.0,
+    "XGBoost": 100.0
+   }
+  },
+  {
+   "feature": "helix_ratio_x_ph",
+   "votes": 1,
+   "mean_rank": 58.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 57.0,
+    "SVM-RFE": 1.0,
+    "Random forest": 33.0,
+    "XGBoost": 144.0
+   }
+  },
+  {
+   "feature": "m_num_h_bond_acceptors",
+   "votes": 1,
+   "mean_rank": 59.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 51.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 87.0,
+    "XGBoost": 99.0
+   }
+  },
+  {
+   "feature": "d_charge_density_pH7.4",
+   "votes": 1,
+   "mean_rank": 60.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 71.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 108.0,
+    "XGBoost": 51.0
+   }
+  },
+  {
+   "feature": "d_net_charge_pH7.4^2",
+   "votes": 1,
+   "mean_rank": 60.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Polynomial (2nd order)",
+   "ranks": {
+    "Lasso": 132.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 43.0,
+    "XGBoost": 62.0
+   }
+  },
+  {
+   "feature": "d_percent_R",
+   "votes": 1,
+   "mean_rank": 60.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 92.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 75.0,
+    "XGBoost": 70.0
+   }
+  },
+  {
+   "feature": "m_tpsa",
+   "votes": 1,
+   "mean_rank": 60.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 60.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 82.0,
+    "XGBoost": 97.0
+   }
+  },
+  {
+   "feature": "gravy_x_temperature",
+   "votes": 1,
+   "mean_rank": 61.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 134.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 38.0,
+    "XGBoost": 65.0
+   }
+  },
+  {
+   "feature": "d_percent_D",
+   "votes": 1,
+   "mean_rank": 61.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 84.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 95.0,
+    "XGBoost": 63.0
+   }
+  },
+  {
+   "feature": "d_hw_hydrophilicity_std",
+   "votes": 1,
+   "mean_rank": 61.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 80.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 100.0,
+    "XGBoost": 59.0
+   }
+  },
+  {
+   "feature": "hydrophobic_residue_percent_x_zeta_np_mv",
+   "votes": 1,
+   "mean_rank": 62.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 139.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 31.0,
+    "XGBoost": 75.0
+   }
+  },
+  {
+   "feature": "protein_conc_mol_l_b",
+   "votes": 1,
+   "mean_rank": 62.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 96.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 55.0,
+    "XGBoost": 96.0
+   }
+  },
+  {
+   "feature": "m_num_oxygens",
+   "votes": 1,
+   "mean_rank": 62.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 62.0,
+    "SVM-RFE": 2.0,
+    "Random forest": 79.0,
+    "XGBoost": 107.0
+   }
+  },
+  {
+   "feature": "d_hydrophobic_residue_percent",
+   "votes": 1,
+   "mean_rank": 62.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 77.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 80.0,
+    "XGBoost": 88.0
+   }
+  },
+  {
+   "feature": "m_mol_mr",
+   "votes": 1,
+   "mean_rank": 63.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 99.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 74.0,
+    "XGBoost": 72.0
+   }
+  },
+  {
+   "feature": "d_net_charge_pH2.0",
+   "votes": 1,
+   "mean_rank": 64.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 70.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 99.0,
+    "XGBoost": 86.0
+   }
+  },
+  {
+   "feature": "d_group_hydrophobic_percent",
+   "votes": 1,
+   "mean_rank": 64.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 74.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 111.0,
+    "XGBoost": 66.0
+   }
+  },
+  {
+   "feature": "d_percent_C",
+   "votes": 1,
+   "mean_rank": 64.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 83.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 88.0,
+    "XGBoost": 80.0
+   }
+  },
+  {
+   "feature": "d_percent_L",
+   "votes": 1,
+   "mean_rank": 65.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 88.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 72.0,
+    "XGBoost": 92.0
+   }
+  },
+  {
+   "feature": "d_hw_hydrophilicity_mean",
+   "votes": 1,
+   "mean_rank": 65.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 79.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 119.0,
+    "XGBoost": 58.0
+   }
+  },
+  {
+   "feature": "d_gravy",
+   "votes": 1,
+   "mean_rank": 66.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 67.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 105.0,
+    "XGBoost": 85.0
+   }
+  },
+  {
+   "feature": "m_num_heavy_atoms",
+   "votes": 1,
+   "mean_rank": 66.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 101.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 56.0,
+    "XGBoost": 101.0
+   }
+  },
+  {
+   "feature": "d_hydrophilic_residue_percent",
+   "votes": 1,
+   "mean_rank": 66.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 78.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 93.0,
+    "XGBoost": 89.0
+   }
+  },
+  {
+   "feature": "d_group_negative_percent",
+   "votes": 1,
+   "mean_rank": 67.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 76.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 124.0,
+    "XGBoost": 60.0
+   }
+  },
+  {
+   "feature": "m_num_valence_electrons",
+   "votes": 1,
+   "mean_rank": 68.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 102.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 62.0,
+    "XGBoost": 102.0
+   }
+  },
+  {
+   "feature": "d_group_positive_percent",
+   "votes": 1,
+   "mean_rank": 68.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 75.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 120.0,
+    "XGBoost": 73.0
+   }
+  },
+  {
+   "feature": "d_percent_Y",
+   "votes": 1,
+   "mean_rank": 69.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 95.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 106.0,
+    "XGBoost": 69.0
+   }
+  },
+  {
+   "feature": "d_percent_F",
+   "votes": 1,
+   "mean_rank": 70.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 86.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 109.0,
+    "XGBoost": 77.0
+   }
+  },
+  {
+   "feature": "d_flexibility_std",
+   "votes": 1,
+   "mean_rank": 70.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 73.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 122.0,
+    "XGBoost": 81.0
+   }
+  },
+  {
+   "feature": "d_percent_N",
+   "votes": 1,
+   "mean_rank": 70.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 90.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 115.0,
+    "XGBoost": 71.0
+   }
+  },
+  {
+   "feature": "d_percent_Q",
+   "votes": 1,
+   "mean_rank": 71.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 91.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 96.0,
+    "XGBoost": 93.0
+   }
+  },
+  {
+   "feature": "m_logp",
+   "votes": 1,
+   "mean_rank": 72.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 98.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 107.0,
+    "XGBoost": 74.0
+   }
+  },
+  {
+   "feature": "m_bertz_ct",
+   "votes": 1,
+   "mean_rank": 72.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 115.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 54.0,
+    "XGBoost": 116.0
+   }
+  },
+  {
+   "feature": "d_percent_E",
+   "votes": 1,
+   "mean_rank": 73.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 85.0,
+    "SVM-RFE": 4.0,
+    "Random forest": 114.0,
+    "XGBoost": 91.0
+   }
+  },
+  {
+   "feature": "m_wiener_index",
+   "votes": 1,
+   "mean_rank": 74.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 116.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 59.0,
+    "XGBoost": 117.0
+   }
+  },
+  {
+   "feature": "m_zagreb1",
+   "votes": 1,
+   "mean_rank": 75.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 117.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 60.0,
+    "XGBoost": 118.0
+   }
+  },
+  {
+   "feature": "d_gravy d_net_charge_pH7.4",
+   "votes": 1,
+   "mean_rank": 75.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Polynomial (2nd order)",
+   "ranks": {
+    "Lasso": 131.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 116.0,
+    "XGBoost": 45.0
+   }
+  },
+  {
+   "feature": "d_percent_W",
+   "votes": 1,
+   "mean_rank": 75.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 94.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 110.0,
+    "XGBoost": 94.0
+   }
+  },
+  {
+   "feature": "m_esol_logs",
+   "votes": 1,
+   "mean_rank": 77.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 100.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 102.0,
+    "XGBoost": 98.0
+   }
+  },
+  {
+   "feature": "m_zagreb2",
+   "votes": 1,
+   "mean_rank": 77.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 118.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 64.0,
+    "XGBoost": 119.0
+   }
+  },
+  {
+   "feature": "_poly_d_net_charge_pH7.4",
+   "votes": 1,
+   "mean_rank": 78.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Polynomial (2nd order)",
+   "ranks": {
+    "Lasso": 128.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 42.0,
+    "XGBoost": 137.0
+   }
+  },
+  {
+   "feature": "m_num_nitrogens",
+   "votes": 1,
+   "mean_rank": 79.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 61.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 143.0,
+    "XGBoost": 106.0
+   }
+  },
+  {
+   "feature": "d_gravy^2",
+   "votes": 1,
+   "mean_rank": 81.0,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Polynomial (2nd order)",
+   "ranks": {
+    "Lasso": 130.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 112.0,
+    "XGBoost": 79.0
+   }
+  },
+  {
+   "feature": "net_charge_pH7.4_x_ph",
+   "votes": 1,
+   "mean_rank": 81.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 137.0,
+    "SVM-RFE": 5.0,
+    "Random forest": 45.0,
+    "XGBoost": 140.0
+   }
+  },
+  {
+   "feature": "m_max_partial_charge",
+   "votes": 1,
+   "mean_rank": 83.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 119.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 86.0,
+    "XGBoost": 120.0
+   }
+  },
+  {
+   "feature": "m_h_bond_acceptor_density",
+   "votes": 1,
+   "mean_rank": 85.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 124.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 83.0,
+    "XGBoost": 128.0
+   }
+  },
+  {
+   "feature": "m_num_sp2_carbons",
+   "votes": 1,
+   "mean_rank": 86.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 103.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 128.0,
+    "XGBoost": 103.0
+   }
+  },
+  {
+   "feature": "np_core_silica",
+   "votes": 1,
+   "mean_rank": 86.25,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "One-hot encoding",
+   "ranks": {
+    "Lasso": 63.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 144.0,
+    "XGBoost": 130.0
+   }
+  },
+  {
+   "feature": "m_charge_variance",
+   "votes": 1,
+   "mean_rank": 87.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 120.0,
+    "SVM-RFE": 7.0,
+    "Random forest": 103.0,
+    "XGBoost": 121.0
+   }
+  },
+  {
+   "feature": "m_num_aromatic_carbons",
+   "votes": 1,
+   "mean_rank": 88.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 105.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 132.0,
+    "XGBoost": 105.0
+   }
+  },
+  {
+   "feature": "m_aromatic_carbon_density",
+   "votes": 1,
+   "mean_rank": 88.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 125.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 91.0,
+    "XGBoost": 129.0
+   }
+  },
+  {
+   "feature": "m_num_sp3_carbons",
+   "votes": 1,
+   "mean_rank": 89.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 104.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 139.0,
+    "XGBoost": 104.0
+   }
+  },
+  {
+   "feature": "m_num_rotatable_bonds",
+   "votes": 1,
+   "mean_rank": 89.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 106.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 135.0,
+    "XGBoost": 108.0
+   }
+  },
+  {
+   "feature": "m_aromatic_ring_ratio",
+   "votes": 1,
+   "mean_rank": 90.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 111.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 129.0,
+    "XGBoost": 113.0
+   }
+  },
+  {
+   "feature": "m_num_aromatic_bonds",
+   "votes": 1,
+   "mean_rank": 91.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 107.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 138.0,
+    "XGBoost": 109.0
+   }
+  },
+  {
+   "feature": "m_num_aromatic_rings",
+   "votes": 1,
+   "mean_rank": 91.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 109.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 134.0,
+    "XGBoost": 111.0
+   }
+  },
+  {
+   "feature": "m_num_rings_total",
+   "votes": 1,
+   "mean_rank": 92.5,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 108.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 142.0,
+    "XGBoost": 110.0
+   }
+  },
+  {
+   "feature": "_poly_d_isoelectric_point",
+   "votes": 1,
+   "mean_rank": 92.5,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Polynomial (2nd order)",
+   "ranks": {
+    "Lasso": 129.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 97.0,
+    "XGBoost": 138.0
+   }
+  },
+  {
+   "feature": "m_fraction_csp3",
+   "votes": 1,
+   "mean_rank": 92.75,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 112.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 136.0,
+    "XGBoost": 114.0
+   }
+  },
+  {
+   "feature": "m_num_aromatic_heterocycles",
+   "votes": 1,
+   "mean_rank": 93.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 110.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 141.0,
+    "XGBoost": 112.0
+   }
+  },
+  {
+   "feature": "m_veber_compliance",
+   "votes": 1,
+   "mean_rank": 93.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 122.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 123.0,
+    "XGBoost": 125.0
+   }
+  },
+  {
+   "feature": "m_fraction_csp2",
+   "votes": 1,
+   "mean_rank": 94.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 113.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 140.0,
+    "XGBoost": 115.0
+   }
+  },
+  {
+   "feature": "isoelectric_point_x_ph",
+   "votes": 1,
+   "mean_rank": 94.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 138.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 94.0,
+    "XGBoost": 141.0
+   }
+  },
+  {
+   "feature": "m_formal_charge",
+   "votes": 1,
+   "mean_rank": 97.25,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 121.0,
+    "SVM-RFE": 9.0,
+    "Random forest": 137.0,
+    "XGBoost": 122.0
+   }
+  },
+  {
+   "feature": "_poly_d_gravy",
+   "votes": 1,
+   "mean_rank": 97.25,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Polynomial (2nd order)",
+   "ranks": {
+    "Lasso": 127.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 118.0,
+    "XGBoost": 136.0
+   }
+  },
+  {
+   "feature": "buffer_Tris",
+   "votes": 1,
+   "mean_rank": 97.75,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "One-hot encoding",
+   "ranks": {
+    "Lasso": 126.0,
+    "SVM-RFE": 3.0,
+    "Random forest": 130.0,
+    "XGBoost": 132.0
+   }
+  },
+  {
+   "feature": "m_ghose_violations",
+   "votes": 1,
+   "mean_rank": 98.0,
+   "selected": false,
+   "origin": "Carried over",
+   "kind": "carried over",
+   "ranks": {
+    "Lasso": 123.0,
+    "SVM-RFE": 10.0,
+    "Random forest": 133.0,
+    "XGBoost": 126.0
+   }
+  },
+  {
+   "feature": "gravy_x_ph",
+   "votes": 1,
+   "mean_rank": 99.25,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 133.0,
+    "SVM-RFE": 8.0,
+    "Random forest": 117.0,
+    "XGBoost": 139.0
+   }
+  },
+  {
+   "feature": "hydrophobic_residue_percent_x_ph",
+   "votes": 1,
+   "mean_rank": 100.25,
+   "selected": false,
+   "origin": "Engineered",
+   "kind": "Pairwise interaction",
+   "ranks": {
+    "Lasso": 140.0,
+    "SVM-RFE": 6.0,
+    "Random forest": 113.0,
+    "XGBoost": 142.0
+   }
+  }
+ ],
+ "families": {
+  "Protein physicochemistry": 9,
+  "Protein–nanoparticle interaction": 4,
+  "Hydrodynamic size": 2,
+  "Protein concentration": 1
+ },
+ "family_order": [
+  "Protein physicochemistry",
+  "Protein–nanoparticle interaction",
+  "Hydrodynamic size",
+  "Protein concentration"
+ ]
+}

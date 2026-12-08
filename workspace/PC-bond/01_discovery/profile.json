@@ -1,0 +1,760 @@
+{
+  "summary": {
+    "columns_numeric": [
+      "temperature",
+      "kb_m1",
+      "logKb",
+      "kb",
+      "unit_index"
+    ],
+    "columns_string": [
+      "paper_doi",
+      "sid",
+      "first_chain",
+      "np_core",
+      "np_shape",
+      "surface_modification",
+      "surface_smiles",
+      "surface_smiles_type",
+      "buffer",
+      "binding_measurement_technique",
+      "binding_calc_model",
+      "quenching_model",
+      "thermodynamic_calc_equation",
+      "fluorimeter_instrument",
+      "zeta_instrument",
+      "tem_instrument",
+      "uv_vis_instrument",
+      "itc_instrument",
+      "protein_uniprot_id",
+      "protein_name"
+    ],
+    "columns_mixed": [
+      "size_tem_lat_nm",
+      "size_tem_lon_nm",
+      "size_dls_lat_nm",
+      "size_dls_lon_nm",
+      "lspr_peak_lat_nm",
+      "lspr_peak_lon_nm",
+      "zeta_np_mv",
+      "buffer_concentration",
+      "ph",
+      "incubation_time",
+      "protein_conc_mol_l"
+    ],
+    "total_string_cells": 7022
+  },
+  "columns": [
+    {
+      "name": "paper_doi",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "10.1016-j.molstruc.2023.136413": 95,
+        "10.1016-j.cbi.2020.109364": 32,
+        "10.1039-C7NR01523B": 31,
+        "10.1021-acsami.1c04063": 28,
+        "10.1021-nn9011187": 25,
+        "10.1016-j.ijbiomac.2023.128339": 24,
+        "10.1016-j.saa.2022.120983": 16,
+        "10.1016-j.cbi.2024.111257": 14,
+        "10.1016-j.ab.2020.113975": 12,
+        "10.1016-j.molstruc.2025.141878": 8,
+        "10.1016-j.apsusc.2022.154201": 2,
+        "10.1016-j.colsurfa.2011.12.001": 2,
+        "10.1016-j.ijpx.2026.100495": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "sid",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "10.1039-C7NR01523B::prot::100": 8,
+        "10.1039-C7NR01523B::prot::97": 8,
+        "10.1039-C7NR01523B::prot::99": 8,
+        "10.1039-C7NR01523B::prot::98": 7,
+        "10.1016-j.ijbiomac.2023.128339::prot::29": 4,
+        "10.1016-j.ijbiomac.2023.128339::prot::30": 4,
+        "10.1016-j.ijbiomac.2023.128339::prot::31": 4,
+        "10.1016-j.ijbiomac.2023.128339::prot::32": 4,
+        "10.1016-j.ijbiomac.2023.128339::prot::33": 4,
+        "10.1016-j.ijbiomac.2023.128339::prot::34": 4,
+        "10.1016-j.saa.2022.120983::prot::72": 4,
+        "10.1016-j.saa.2022.120983::prot::73": 4,
+        "10.1016-j.saa.2022.120983::prot::74": 4,
+        "10.1016-j.saa.2022.120983::prot::75": 4,
+        "10.1021-nn9011187::prot::90": 4,
+        "10.1021-nn9011187::prot::91": 4,
+        "10.1021-nn9011187::prot::92": 4,
+        "10.1021-nn9011187::prot::93": 4,
+        "10.1016-j.ab.2020.113975::prot::00": 3,
+        "10.1016-j.ab.2020.113975::prot::01": 3,
+        "10.1016-j.ab.2020.113975::prot::02": 3,
+        "10.1016-j.ab.2020.113975::prot::03": 3,
+        "10.1016-j.molstruc.2023.136413::prot::36": 3,
+        "10.1016-j.molstruc.2023.136413::prot::37": 3,
+        "10.1016-j.molstruc.2023.136413::prot::38": 3,
+        "10.1016-j.molstruc.2023.136413::prot::39": 3,
+        "10.1016-j.molstruc.2023.136413::prot::40": 3,
+        "10.1016-j.molstruc.2023.136413::prot::41": 3,
+        "10.1016-j.molstruc.2023.136413::prot::42": 3,
+        "10.1016-j.molstruc.2023.136413::prot::43": 3,
+        "10.1016-j.molstruc.2023.136413::prot::44": 3,
+        "10.1016-j.molstruc.2023.136413::prot::45": 3,
+        "10.1016-j.molstruc.2023.136413::prot::46": 3,
+        "10.1016-j.molstruc.2023.136413::prot::47": 3,
+        "10.1016-j.molstruc.2023.136413::prot::48": 3,
+        "10.1016-j.molstruc.2023.136413::prot::49": 3,
+        "10.1016-j.molstruc.2023.136413::prot::50": 3,
+        "10.1016-j.molstruc.2023.136413::prot::51": 3,
+        "10.1016-j.molstruc.2023.136413::prot::52": 3,
+        "10.1016-j.molstruc.2023.136413::prot::53": 3,
+        "10.1016-j.molstruc.2023.136413::prot::54": 3,
+        "10.1016-j.molstruc.2023.136413::prot::55": 3,
+        "10.1016-j.molstruc.2023.136413::prot::56": 3,
+        "10.1016-j.molstruc.2023.136413::prot::57": 3,
+        "10.1016-j.molstruc.2023.136413::prot::58": 3,
+        "10.1016-j.molstruc.2023.136413::prot::59": 3,
+        "10.1016-j.molstruc.2023.136413::prot::60": 3,
+        "10.1016-j.molstruc.2023.136413::prot::61": 3,
+        "10.1016-j.molstruc.2023.136413::prot::62": 3,
+        "10.1016-j.molstruc.2023.136413::prot::64": 3
+      },
+      "string_distribution_truncated": true,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "first_chain",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "P01857": 59,
+        "P02671": 43,
+        "P02769": 41,
+        "P00761": 39,
+        "P02787": 20,
+        "P02768": 17,
+        "Q3SZR3": 16,
+        "P69905": 14,
+        "P00698": 8,
+        "P01966": 8,
+        "P12763": 6,
+        "P01308": 4,
+        "P00767": 4,
+        "P00921": 4,
+        "P02672": 4,
+        "P68082": 4
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "np_core",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "gold": 213,
+        "silver": 52,
+        "iron oxide": 24,
+        "silica": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "np_shape",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "sphere": 271,
+        "rod": 8,
+        "triangular prism": 6,
+        "triangular plates": 4,
+        "cubic": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "size_tem_lat_nm",
+      "n_total": 291,
+      "n_numeric": 267,
+      "n_string": 24,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 24
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "13",
+        "13",
+        "13",
+        "13",
+        "13"
+      ]
+    },
+    {
+      "name": "size_tem_lon_nm",
+      "n_total": 291,
+      "n_numeric": 267,
+      "n_string": 24,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 24
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "13",
+        "13",
+        "13",
+        "13",
+        "13"
+      ]
+    },
+    {
+      "name": "size_dls_lat_nm",
+      "n_total": 291,
+      "n_numeric": 219,
+      "n_string": 72,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 72
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "9.3",
+        "9.3",
+        "35.2",
+        "35.2",
+        "59.1"
+      ]
+    },
+    {
+      "name": "size_dls_lon_nm",
+      "n_total": 291,
+      "n_numeric": 219,
+      "n_string": 72,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 72
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "9.3",
+        "9.3",
+        "35.2",
+        "35.2",
+        "59.1"
+      ]
+    },
+    {
+      "name": "lspr_peak_lat_nm",
+      "n_total": 291,
+      "n_numeric": 40,
+      "n_string": 251,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 251
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "529",
+        "529",
+        "529",
+        "529",
+        "529"
+      ]
+    },
+    {
+      "name": "lspr_peak_lon_nm",
+      "n_total": 291,
+      "n_numeric": 16,
+      "n_string": 275,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 275
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "529",
+        "529",
+        "529",
+        "529",
+        "529"
+      ]
+    },
+    {
+      "name": "zeta_np_mv",
+      "n_total": 291,
+      "n_numeric": 203,
+      "n_string": 88,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 88
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "-15.2",
+        "-15.2",
+        "-15.2",
+        "-15.2",
+        "-15.2"
+      ]
+    },
+    {
+      "name": "surface_modification",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "citrate": 104,
+        "quercetin": 31,
+        "galangin": 24,
+        "kaempferol": 24,
+        "myricetin": 24,
+        "PVP": 12,
+        "PEG": 12,
+        "CTAB": 10,
+        "PVAL-OH": 8,
+        "PVAL-NH2": 8,
+        "PVAL-COOH": 8,
+        "AOT": 6,
+        "Tween-80": 4,
+        "Brij-35": 4,
+        "GSH": 4,
+        "p(4VP)": 2,
+        "PLL": 2,
+        "EDAS": 2,
+        "PEG-thiol (5 kDa)": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "surface_smiles",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "[O-]C(=O)CC(O)(CC(=O)[O-])C(=O)[O-]": 104,
+        "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O": 31,
+        "C1=CC=C(C=C1)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O": 24,
+        "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O": 24,
+        "C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O": 24,
+        "C=CN1CCCC1=O": 12,
+        "C1CO1": 12,
+        "CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-]": 10,
+        "C=C(O)": 8,
+        "C=C(N)": 8,
+        "OCC(O)CC(=O)O": 8,
+        "CCCCC(CC)COC(=O)CC(C(=O)OCC(CC)CCCC)S(=O)(=O)O.[Na]": 6,
+        "CCCCCCCCC=CCCCCCCCC(=O)OCCOCC(C1C(CC(O1)OCCO)OCCO)OCCO": 4,
+        "CCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO": 4,
+        "C(CC(=O)N[C@@H](CS)C(=O)NCC(=O)O)[C@@H](C(=O)O)N": 4,
+        "C=CC1=CC=NC=C1": 2,
+        "NCCCCC(=O)O": 2,
+        "CO[Si](CCCNCCN)(OC)OC": 2,
+        "SCCO": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "surface_smiles_type",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "small_molecule": 237,
+        "monomer": 54
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "buffer",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "phosphate buffer": 115,
+        "water": 60,
+        "phosphate buffered saline": 48,
+        "Tris": 43,
+        "DPBS (without Ca2+ and Mg2+)": 25
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "buffer_concentration",
+      "n_total": 291,
+      "n_numeric": 61,
+      "n_string": 230,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 230
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "0.01",
+        "0.01",
+        "0.01",
+        "0.01",
+        "0.01"
+      ]
+    },
+    {
+      "name": "ph",
+      "n_total": 291,
+      "n_numeric": 267,
+      "n_string": 24,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 24
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "7.4",
+        "7.4",
+        "7.4",
+        "7.4",
+        "7.4"
+      ]
+    },
+    {
+      "name": "temperature",
+      "n_total": 291,
+      "n_numeric": 291,
+      "n_string": 0,
+      "inferred_kind": "numeric",
+      "string_value_distribution": {},
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "293",
+        "293",
+        "293",
+        "298",
+        "298"
+      ]
+    },
+    {
+      "name": "incubation_time",
+      "n_total": 291,
+      "n_numeric": 165,
+      "n_string": 126,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 126
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "0.167",
+        "0.167",
+        "0.167",
+        "0.167",
+        "0.167"
+      ]
+    },
+    {
+      "name": "binding_measurement_technique",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "fluorescence_quenching": 153,
+        "": 119,
+        "ITC": 19
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "binding_calc_model",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "Hill / double-logarithmic equation": 236,
+        "modified Stern-Volmer": 36,
+        "ITC single-site": 15,
+        "two independent binding sites": 2,
+        "": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "quenching_model",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "Stern-Volmer": 256,
+        "": 35
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "thermodynamic_calc_equation",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "van't Hoff": 145,
+        "": 144,
+        "ITC": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "fluorimeter_instrument",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "Agilent Cary Eclipse": 176,
+        "": 57,
+        "Olis RSM 1000F": 32,
+        "BioTek Synergy MX": 24,
+        "Shimadzu RF-5301PC": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "zeta_instrument",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "Brookhaven NanoBrook 90Plus Zeta": 133,
+        "": 77,
+        "Malvern Zetasizer Nano ZS": 36,
+        "Nicomp 380": 31,
+        "Horiba SZ-100": 14
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "tem_instrument",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "JEOL JEM-2100": 117,
+        "": 77,
+        "Zeiss TEM 902A": 32,
+        "FEI Tecnai G2 20": 31,
+        "JEOL JEM-2100 (HR)": 30,
+        "FEI Tecnai Spirit G2": 2,
+        "JEOL JEM-200CX": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "uv_vis_instrument",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "Shimadzu UV-2600": 133,
+        "": 88,
+        "Agilent Cary 100": 32,
+        "BioTek Synergy MX": 24,
+        "Jasco V-570": 12,
+        "PG Instruments T90+": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "itc_instrument",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "": 256,
+        "Malvern MicroCal ITC-200": 33,
+        "TA Instruments Nano ITC": 2
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "protein_uniprot_id",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "P01857": 59,
+        "P02671/P02675/P02679": 43,
+        "P02769": 41,
+        "P00761": 39,
+        "P02787": 20,
+        "P02768": 17,
+        "Q3SZR3": 16,
+        "P69905/P68871": 14,
+        "P00698": 8,
+        "P01966/P02070": 8,
+        "P12763": 6,
+        "P01308": 4,
+        "P00767": 4,
+        "P00921": 4,
+        "P02672/P02676/P12799": 4,
+        "P68082": 4
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "protein_name",
+      "n_total": 291,
+      "n_numeric": 0,
+      "n_string": 291,
+      "inferred_kind": "string",
+      "string_value_distribution": {
+        "human immunoglobulin G": 59,
+        "human fibrinogen": 43,
+        "bovine serum albumin": 41,
+        "porcine trypsin": 39,
+        "human transferrin": 20,
+        "human serum albumin": 17,
+        "bovine α-1-acid glycoprotein": 16,
+        "human hemoglobin": 14,
+        "hen egg white lysozyme": 8,
+        "bovine hemoglobin": 8,
+        "bovine fetuin-A": 6,
+        "human insulin": 4,
+        "bovine chymotrypsin": 4,
+        "bovine carbonic anhydrase": 4,
+        "bovine fibrinogen": 4,
+        "horse myoglobin": 4
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": []
+    },
+    {
+      "name": "protein_conc_mol_l",
+      "n_total": 291,
+      "n_numeric": 275,
+      "n_string": 16,
+      "inferred_kind": "mixed",
+      "string_value_distribution": {
+        "": 16
+      },
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "1e-06",
+        "1e-06",
+        "1e-06",
+        "1e-06",
+        "1e-06"
+      ]
+    },
+    {
+      "name": "kb_m1",
+      "n_total": 291,
+      "n_numeric": 291,
+      "n_string": 0,
+      "inferred_kind": "numeric",
+      "string_value_distribution": {},
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "22636",
+        "1395.7",
+        "1934.6",
+        "19656",
+        "1013.2"
+      ]
+    },
+    {
+      "name": "logKb",
+      "n_total": 291,
+      "n_numeric": 291,
+      "n_string": 0,
+      "inferred_kind": "numeric",
+      "string_value_distribution": {},
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "4.35479968526329",
+        "3.144792078497715",
+        "3.2865911834373263",
+        "4.2934951434720245",
+        "3.00569518111851"
+      ]
+    },
+    {
+      "name": "kb",
+      "n_total": 291,
+      "n_numeric": 291,
+      "n_string": 0,
+      "inferred_kind": "numeric",
+      "string_value_distribution": {},
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "22636",
+        "1395.7",
+        "1934.6",
+        "19656",
+        "1013.2"
+      ]
+    },
+    {
+      "name": "unit_index",
+      "n_total": 291,
+      "n_numeric": 291,
+      "n_string": 0,
+      "inferred_kind": "numeric",
+      "string_value_distribution": {},
+      "string_distribution_truncated": false,
+      "sample_numeric_values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  ],
+  "report_path": "<repo>/01_discovery/figures/00_type_bar/profile.json",
+  "figure": {
+    "name": "type_bar",
+    "paths": {
+      "png": "<repo>/01_discovery/figures/00_type_bar/type_bar.png",
+      "pdf": "<repo>/01_discovery/figures/00_type_bar/type_bar.pdf",
+      "svg": "<repo>/01_discovery/figures/00_type_bar/type_bar.svg"
+    }
+  }
+}

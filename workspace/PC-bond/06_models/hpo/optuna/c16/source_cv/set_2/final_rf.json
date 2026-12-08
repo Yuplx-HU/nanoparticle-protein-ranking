@@ -1,0 +1,138 @@
+{
+  "cond": "c16",
+  "split": "source_cv",
+  "set": "set_2",
+  "model": "rf",
+  "search": "optuna",
+  "trials": 30,
+  "features": [
+    "d_coil_ratio",
+    "d_instability_index",
+    "d_molar_extinction_reduced",
+    "d_percent_H",
+    "d_percent_P",
+    "d_percent_T",
+    "hydrophobic_pct_x_coating_logp",
+    "hydrophobic_residue_percent_x_size_tem_lat_nm",
+    "molecular_weight_x_size_tem_lat_nm",
+    "net_charge_x_coating_tpsa",
+    "pI_x_coating_hbd",
+    "protein_conc_mol_l_b_log10",
+    "size_dls_lat_nm",
+    "size_dls_lat_nm_log",
+    "temperature",
+    "zeta_np_mv"
+  ],
+  "best_params": {
+    "n_estimators": 97,
+    "max_depth": 40,
+    "min_samples_split": 10,
+    "min_samples_leaf": 1,
+    "max_features": 0.8565950012385452,
+    "max_samples": 0.9294016867025687
+  },
+  "param_rule": "并列 5 组，取 val 最高",
+  "per_fold": [
+    {
+      "fold": 1,
+      "best_params": {
+        "n_estimators": 76,
+        "max_depth": 20,
+        "min_samples_split": 30,
+        "min_samples_leaf": 1,
+        "max_features": 0.354250766154614,
+        "max_samples": 0.5947121824437813
+      },
+      "val_auc": 0.856036866359447
+    },
+    {
+      "fold": 2,
+      "best_params": {
+        "n_estimators": 474,
+        "max_depth": 40,
+        "min_samples_split": 16,
+        "min_samples_leaf": 2,
+        "max_features": 0.7736267969726038,
+        "max_samples": 0.7851587771186375
+      },
+      "val_auc": 0.8545454545454545
+    },
+    {
+      "fold": 3,
+      "best_params": {
+        "n_estimators": 778,
+        "max_depth": 24,
+        "min_samples_split": 14,
+        "min_samples_leaf": 1,
+        "max_features": 0.5447884443002831,
+        "max_samples": 0.8909439828362682
+      },
+      "val_auc": 0.75
+    },
+    {
+      "fold": 4,
+      "best_params": {
+        "n_estimators": 947,
+        "max_depth": 22,
+        "min_samples_split": 19,
+        "min_samples_leaf": 1,
+        "max_features": 0.4362518134569036,
+        "max_samples": 0.9911359334132503
+      },
+      "val_auc": 0.8026243284198925
+    },
+    {
+      "fold": 5,
+      "best_params": {
+        "n_estimators": 97,
+        "max_depth": 40,
+        "min_samples_split": 10,
+        "min_samples_leaf": 1,
+        "max_features": 0.8565950012385452,
+        "max_samples": 0.9294016867025687
+      },
+      "val_auc": 0.8724744967048839
+    }
+  ],
+  "clf": {
+    "acc": 0.7246376811594203,
+    "prec": 0.71875,
+    "rec": 0.696969696969697,
+    "f1w": 0.7244055527557614,
+    "f1m": 0.723709167544784,
+    "mcc": 0.44772407674185777,
+    "auc": 0.7920875420875421
+  },
+  "rank": {
+    "top1": 0.4375,
+    "down1": 0.5625,
+    "kendall_b": 0.4300659931774061,
+    "spearman_rho": 0.5582784707521048,
+    "bt_top1": 0.375,
+    "bt_down1": 0.6875,
+    "bt_kendall_b": 0.4489108866146909,
+    "bt_spearman_rho": 0.5753380784586841,
+    "n_batch": 16,
+    "random_top1": 0.3020833333333333,
+    "top1_n2": 1.0,
+    "down1_n2": 1.0,
+    "kendall_b_n2": 1.0,
+    "spearman_rho_n2": 1.0,
+    "bt_top1_n2": 1.0,
+    "bt_down1_n2": 1.0,
+    "bt_kendall_b_n2": 1.0,
+    "bt_spearman_rho_n2": 1.0,
+    "n_batch_n2": 1,
+    "random_top1_n2": 0.5,
+    "top1_n3": 0.4,
+    "down1_n3": 0.5333333333333333,
+    "kendall_b_n3": 0.3920703927225666,
+    "spearman_rho_n3": 0.528830368802245,
+    "bt_top1_n3": 0.3333333333333333,
+    "bt_down1_n3": 0.6666666666666666,
+    "bt_kendall_b_n3": 0.4121716123890036,
+    "bt_spearman_rho_n3": 0.547027283689263,
+    "n_batch_n3": 15,
+    "random_top1_n3": 0.28888888888888886
+  }
+}

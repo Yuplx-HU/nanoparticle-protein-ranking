@@ -1,0 +1,13 @@
+﻿column,in_pair_table,delta_n,delta_nonzero,delta_nonzero_share,delta_abs_median,is_delta_carrier,verdict
+size_tem_lat_nm,False,0,0,0.0,0.0,False,no_pair_column
+size_tem_lon_nm,False,0,0,0.0,0.0,False,no_pair_column
+size_dls_lat_nm,False,0,0,0.0,0.0,False,no_pair_column
+size_dls_lon_nm,False,0,0,0.0,0.0,False,no_pair_column
+lspr_peak_lat_nm,False,0,0,0.0,0.0,False,no_pair_column
+lspr_peak_lon_nm,False,0,0,0.0,0.0,False,no_pair_column
+zeta_np_mv,False,0,0,0.0,0.0,False,no_pair_column
+buffer_concentration,False,0,0,0.0,0.0,False,no_pair_column
+ph,False,0,0,0.0,0.0,False,no_pair_column
+temperature,False,0,0,0.0,0.0,False,no_pair_column
+incubation_time,False,0,0,0.0,0.0,False,no_pair_column
+protein_conc_mol_l,False,0,0,0.0,0.0,False,no_pair_column

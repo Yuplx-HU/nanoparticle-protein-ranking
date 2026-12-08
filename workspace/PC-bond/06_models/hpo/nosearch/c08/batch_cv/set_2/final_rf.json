@@ -1,0 +1,88 @@
+{
+  "cond": "c08",
+  "split": "batch_cv",
+  "set": "set_2",
+  "model": "rf",
+  "search": "nosearch",
+  "trials": 30,
+  "features": [
+    "d_molar_extinction_oxidized",
+    "d_molar_extinction_reduced",
+    "d_percent_A",
+    "d_percent_H",
+    "d_percent_T",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "zeta_np_mv"
+  ],
+  "best_params": {},
+  "param_rule": "众数 5/5",
+  "per_fold": [
+    {
+      "fold": 1,
+      "best_params": {},
+      "val_auc": 0.8914431673052362
+    },
+    {
+      "fold": 2,
+      "best_params": {},
+      "val_auc": 0.9872286079182631
+    },
+    {
+      "fold": 3,
+      "best_params": {},
+      "val_auc": 0.9610969387755103
+    },
+    {
+      "fold": 4,
+      "best_params": {},
+      "val_auc": 0.9062500000000001
+    },
+    {
+      "fold": 5,
+      "best_params": {},
+      "val_auc": 0.8984674329501916
+    }
+  ],
+  "clf": {
+    "acc": 0.7761194029850746,
+    "prec": 0.7567567567567568,
+    "rec": 0.8235294117647058,
+    "f1w": 0.7755187843478782,
+    "f1m": 0.7753185781354794,
+    "mcc": 0.5537714443208186,
+    "auc": 0.8863636363636364
+  },
+  "rank": {
+    "top1": 0.7,
+    "down1": 0.75,
+    "kendall_b": 0.6023809523809524,
+    "spearman_rho": 0.6428571428571429,
+    "bt_top1": 0.75,
+    "bt_down1": 0.75,
+    "bt_kendall_b": 0.6023809523809522,
+    "bt_spearman_rho": 0.6278571428571429,
+    "n_batch": 20,
+    "random_top1": 0.39464285714285713,
+    "top1_n2": 0.8,
+    "down1_n2": 0.8,
+    "kendall_b_n2": 0.6,
+    "spearman_rho_n2": 0.6,
+    "bt_top1_n2": 0.8,
+    "bt_down1_n2": 0.8,
+    "bt_kendall_b_n2": 0.6,
+    "bt_spearman_rho_n2": 0.6,
+    "n_batch_n2": 10,
+    "random_top1_n2": 0.5,
+    "top1_n3": 0.6,
+    "down1_n3": 0.7,
+    "kendall_b_n3": 0.6047619047619047,
+    "spearman_rho_n3": 0.6857142857142857,
+    "bt_top1_n3": 0.7,
+    "bt_down1_n3": 0.7,
+    "bt_kendall_b_n3": 0.6047619047619047,
+    "bt_spearman_rho_n3": 0.6557142857142857,
+    "n_batch_n3": 10,
+    "random_top1_n3": 0.28928571428571426
+  }
+}

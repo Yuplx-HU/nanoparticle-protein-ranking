@@ -1,0 +1,35 @@
+{
+  "split": "batch_cv",
+  "set": "set_4",
+  "cond": "c16",
+  "params": {
+    "top_k": 25,
+    "votes": 2,
+    "mean_rank_max": 20,
+    "max_features": 16
+  },
+  "n_outer_train": 279,
+  "n_candidates": 116,
+  "n_features_constructed": 155,
+  "n_hit_before_cap": 60,
+  "n_selected": 16,
+  "selected": [
+    "buffer_phosphate buffered saline",
+    "d_instability_index",
+    "d_molar_extinction_reduced",
+    "d_percent_A",
+    "d_percent_I",
+    "d_percent_P",
+    "d_percent_S",
+    "d_percent_T",
+    "helix_ratio_x_ph",
+    "helix_ratio_x_size_tem_lat_nm",
+    "hydrophobic_pct_x_coating_logp",
+    "hydrophobic_residue_percent_x_size_tem_lat_nm",
+    "m_balaban_j",
+    "molecular_weight_x_size_tem_lat_nm",
+    "size_dls_lat_nm",
+    "size_dls_lat_nm_log"
+  ],
+  "note": "特征在完整训练集 outer_train 上筛一次，五折共用同一清单；折内不重选特征；变换器在 outer_train 上 fit，测试集不参与"
+}

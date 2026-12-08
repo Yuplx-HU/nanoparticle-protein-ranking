@@ -1,0 +1,96 @@
+{
+  "cond": "c16",
+  "split": "source_cv",
+  "set": "set_4",
+  "model": "tabpfn_noimp",
+  "features": [
+    "d_coil_ratio",
+    "d_helix_ratio",
+    "d_instability_index",
+    "d_molar_extinction_reduced",
+    "d_percent_A",
+    "d_percent_I",
+    "d_percent_P",
+    "gauss_protein_np_charge",
+    "helix_ratio_x_temperature",
+    "helix_ratio_x_zeta_np_mv",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "net_charge_x_coating_tpsa",
+    "pI_x_coating_hbd",
+    "protein_mw_x_coating_mw",
+    "size_dls_lat_nm_log"
+  ],
+  "best_params": {},
+  "param_rule": "众数 5/5",
+  "per_fold": [
+    {
+      "fold": 1,
+      "best_params": {},
+      "val_auc": 0.9126984126984127
+    },
+    {
+      "fold": 2,
+      "best_params": {},
+      "val_auc": 0.9841269841269842
+    },
+    {
+      "fold": 3,
+      "best_params": {},
+      "val_auc": 0.9883870967741936
+    },
+    {
+      "fold": 4,
+      "best_params": {},
+      "val_auc": 0.9233716475095785
+    },
+    {
+      "fold": 5,
+      "best_params": {},
+      "val_auc": 0.9807692307692308
+    }
+  ],
+  "clf": {
+    "acc": 0.5942028985507246,
+    "prec": 0.7586206896551724,
+    "rec": 0.5116279069767442,
+    "f1w": 0.5977894890938369,
+    "f1m": 0.5934343434343434,
+    "mcc": 0.23796845692371602,
+    "auc": 0.6958855098389982
+  },
+  "rank": {
+    "top1": 0.5227272727272727,
+    "down1": 0.5681818181818182,
+    "kendall_b": 0.1783918375568573,
+    "spearman_rho": 0.20491426740947355,
+    "bt_top1": 0.5227272727272727,
+    "bt_down1": 0.5909090909090909,
+    "bt_kendall_b": 0.18596759513261493,
+    "bt_spearman_rho": 0.20945972195492812,
+    "n_batch": 44,
+    "random_top1": 0.46590909090909083,
+    "top1_n2": 0.5675675675675675,
+    "down1_n2": 0.5675675675675675,
+    "kendall_b_n2": 0.13513513513513514,
+    "spearman_rho_n2": 0.13513513513513514,
+    "bt_top1_n2": 0.5675675675675675,
+    "bt_down1_n2": 0.5675675675675675,
+    "bt_kendall_b_n2": 0.13513513513513514,
+    "bt_spearman_rho_n2": 0.13513513513513514,
+    "n_batch_n2": 37,
+    "random_top1_n2": 0.5,
+    "top1_n3": 0.2857142857142857,
+    "down1_n3": 0.5714285714285714,
+    "kendall_b_n3": 0.407034407500246,
+    "spearman_rho_n3": 0.5737468237166912,
+    "bt_top1_n3": 0.2857142857142857,
+    "bt_down1_n3": 0.7142857142857143,
+    "bt_kendall_b_n3": 0.45465345511929367,
+    "bt_spearman_rho_n3": 0.6023182522881197,
+    "n_batch_n3": 7,
+    "random_top1_n3": 0.2857142857142857
+  },
+  "search": "bayes",
+  "trials": 30
+}

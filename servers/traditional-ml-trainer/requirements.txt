@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+scipy
+joblib
+xgboost
+lightgbm
+# Heuristic HPO strategies (optional; install only the ones you use):
+scikit-optimize   # for search_strategy="bayes" (BayesSearchCV, Gaussian-process)
+optuna            # for search_strategy="optuna" (TPE sampler)

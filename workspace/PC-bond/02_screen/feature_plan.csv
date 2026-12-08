@@ -1,0 +1,48 @@
+﻿column,decision,method,reason
+protein_a,drop,,duplicate of `first_chain_a` (identical on all rows); descriptors are expanded from `first_chain_*` instead
+protein_b,drop,,duplicate of `first_chain_b` (identical on all rows); descriptors are expanded from `first_chain_*` instead
+y,drop,,the label — never a feature
+paper_doi,drop,,"identifier — kept as a grouping key for the split, never a feature"
+sid,drop,,batch identifier — grouping key only
+np_core,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+np_shape,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+size_tem_lat_nm,keep,pass_through + interaction,"batch-constant numeric (Δ≡0 in every batch), so the pair-level value is identical for both partners. Per user decision it stays as a main effect and also feeds curated interactions with protein descriptors"
+size_tem_lon_nm,keep,pass_through + interaction,"batch-constant numeric (Δ≡0 in every batch), so the pair-level value is identical for both partners. Per user decision it stays as a main effect and also feeds curated interactions with protein descriptors"
+size_dls_lat_nm,keep,pass_through + interaction,"batch-constant numeric (Δ≡0 in every batch), so the pair-level value is identical for both partners. Per user decision it stays as a main effect and also feeds curated interactions with protein descriptors"
+size_dls_lon_nm,drop,,"exact duplicate of `size_dls_lat_nm` (same coverage, identical on all rows)"
+lspr_peak_lat_nm,keep,pass_through + interaction,"batch-constant numeric (Δ≡0 in every batch), so the pair-level value is identical for both partners. Per user decision it stays as a main effect and also feeds curated interactions with protein descriptors"
+lspr_peak_lon_nm,keep,pass_through + interaction,"batch-constant numeric (Δ≡0 in every batch), so the pair-level value is identical for both partners. Per user decision it stays as a main effect and also feeds curated interactions with protein descriptors"
+zeta_np_mv,keep,pass_through + interaction,"batch-constant numeric (Δ≡0 in every batch), so the pair-level value is identical for both partners. Per user decision it stays as a main effect and also feeds curated interactions with protein descriptors"
+surface_modification,drop,,"redundant with the surface descriptors expanded from `surface_smiles` (e.g. `citrate` is coarse where the SMILES gives the actual ligand chemistry) — user decision, Step 4"
+surface_smiles,expand,feat_generate_molecule,coating SMILES → 44 RDKit 2D descriptors
+surface_smiles_type,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+buffer,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+buffer_concentration,drop,,"user decision (2026-10-23): dropped entirely. It has only three levels (0.01 / 0.1 / 0.2 M) with 93.7% at 0.01 and covers just 126/347 pairs, so it behaves like a coarse categorical with a near-degenerate level rather than a continuous concentration"
+ph,keep,pass_through + interaction,"batch-constant numeric (Δ≡0 in every batch), so the pair-level value is identical for both partners. Per user decision it stays as a main effect and also feeds curated interactions with protein descriptors"
+temperature,keep,pass_through + interaction,"batch-constant numeric (Δ≡0 in every batch), so the pair-level value is identical for both partners. Per user decision it stays as a main effect and also feeds curated interactions with protein descriptors"
+incubation_time,keep,pass_through + interaction,"batch-constant numeric (Δ≡0 in every batch), so the pair-level value is identical for both partners. Per user decision it stays as a main effect and also feeds curated interactions with protein descriptors"
+binding_measurement_technique,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+binding_calc_model,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+quenching_model,drop,,"zero variance (single level, 240/347 non-null) — no information"
+thermodynamic_calc_equation,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+fluorimeter_instrument,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+zeta_instrument,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+tem_instrument,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+uv_vis_instrument,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+itc_instrument,keep,pass_through + one_hot,batch-constant categorical (Δ≡0 in every batch). Per user decision it stays as a main effect (it lets a tree partition batches) AND is one-hot encoded for the linear path
+first_chain_a,expand,feat_generate_protein,UniProt accession → 48 protein descriptors
+protein_uniprot_id_a,drop,,superseded by first_chain (same accession; the multi-chain suffix is not used by the pair key)
+protein_name_a,drop,,free text; the UniProt accession is the computable key
+protein_conc_mol_l_a,construct,log10,"protein-level and varies within a batch; across 4.65 orders of magnitude, so it enters the feature set only through `log10`"
+kb_m1_a,drop,,LEAK — the target quantity as extracted from the paper
+logKb_a,drop,,LEAK — the label source; y = 1{logKb_A > logKb_B}
+kb_a,drop,,LEAK — the binding constant itself (same quantity as the label source)
+unit_index_a,drop,,row index — no physical meaning
+first_chain_b,expand,feat_generate_protein,UniProt accession → 48 protein descriptors
+protein_uniprot_id_b,drop,,superseded by first_chain (same accession; the multi-chain suffix is not used by the pair key)
+protein_name_b,drop,,free text; the UniProt accession is the computable key
+protein_conc_mol_l_b,construct,log10,"protein-level and varies within a batch; across 4.65 orders of magnitude, so it enters the feature set only through `log10`"
+kb_m1_b,drop,,LEAK — the target quantity as extracted from the paper
+logKb_b,drop,,LEAK — the label source; y = 1{logKb_A > logKb_B}
+kb_b,drop,,LEAK — the binding constant itself (same quantity as the label source)
+unit_index_b,drop,,row index — no physical meaning

@@ -1,0 +1,180 @@
+{
+ "figure": "Figure 1",
+ "source_script": "scripts/15_fig_dataset_data.py + scripts/16_fig_dataset_panels.py",
+ "files": {
+  "composite": [
+   "fig1_dataset.png",
+   "fig1_dataset.pdf",
+   "fig1_dataset.svg"
+  ],
+  "panels": "panel_a..panel_f.{png,pdf,svg}",
+  "data": "data.json"
+ },
+ "caption_zh": "数据集的重建与分布。",
+ "panels": {
+  "a": {
+   "question": "497 个样本怎样一步步降到 291",
+   "encoding": "一行一步；橙色柱长=本步删减量；浅灰横条=上一级水平；虚线=台阶；右列=存量",
+   "steps": [
+    [
+     "Source units",
+     497,
+     0
+    ],
+    [
+     "Drop Hill > 1.5",
+     484,
+     -13
+    ],
+    [
+     "Merge repeats",
+     474,
+     -10
+    ],
+    [
+     "Drop single-protein batches",
+     291,
+     -183
+    ]
+   ]
+  },
+  "b": {
+   "question": "数据集由哪些材料与条件构成",
+   "encoding": "每行一根条=一个类别；条长=该类别的占比（分母 347 对）；组名写在组首行上方；条端数字=百分比；占比 <1% 合并为 other",
+   "denominator": 347,
+   "groups": {
+    "Core material": [
+     [
+      "Gold",
+      284
+     ],
+     [
+      "Iron oxide",
+      36
+     ],
+     [
+      "Silver",
+      26
+     ],
+     [
+      "Silica",
+      1
+     ]
+    ],
+    "Shape": [
+     [
+      "Sphere",
+      337
+     ],
+     [
+      "Rod",
+      4
+     ],
+     [
+      "Triangular prism",
+      3
+     ],
+     [
+      "Triangular plates",
+      2
+     ],
+     [
+      "Cubic",
+      1
+     ]
+    ],
+    "Coating class": [
+     [
+      "Small molecule",
+      296
+     ],
+     [
+      "Monomeric polymer",
+      51
+     ]
+    ],
+    "Buffer": [
+     [
+      "Phosphate buffer",
+      120
+     ],
+     [
+      "Tris",
+      117
+     ],
+     [
+      "PBS",
+      48
+     ],
+     [
+      "DPBS",
+      32
+     ],
+     [
+      "Water",
+      30
+     ]
+    ],
+    "Assay": [
+     [
+      "Fluorescence quenching",
+      174
+     ],
+     [
+      "Not recorded",
+      122
+     ],
+     [
+      "ITC",
+      51
+     ]
+    ]
+   },
+   "note": "shape 的 rod 1.2% 单独成条，prism/plates/cubic 合计 1.7% 记为 other"
+  },
+  "c": {
+   "question": "批内差异与批间差异哪个大",
+   "encoding": "一点一批次；x=批内中位数，y=批内极差；灰虚线=跨度中位数；顶部红色双向箭头=批内中位数分布范围",
+   "n_batches": 101,
+   "span_median": 0.784,
+   "median_range": [
+    2.77,
+    13.17
+   ],
+   "decades": 10.4
+  },
+  "d": {
+   "question": "论文贡献有多不均衡",
+   "encoding": "柱=单元数（蓝）；橙线=累计占比（右轴）；红括号=前两篇合计",
+   "top1_share": 0.326,
+   "top2_cum": 0.436
+  },
+  "e": {
+   "question": "哪些蛋白质贡献了多数样本",
+   "encoding": "横条=单元数，颜色=该蛋白质出现的论文数（4 档）",
+   "n_entries": 16,
+   "top": [
+    [
+     "Human IgG",
+     59,
+     7
+    ],
+    [
+     "Human fibrinogen",
+     43,
+     3
+    ],
+    [
+     "Bovine serum albumin",
+     41,
+     5
+    ]
+   ]
+  }
+ },
+ "caveats": [
+  "图内英文，正文中文引用图 1a-图 1e",
+  "b 面板分母为 347 对；测定技术一行含 122 对未记录（35.2%），故荧光淬灭为 50.1%，只计已记录的 225 对时为 77.3%",
+  "c 面板纵轴为批内极差（最大值减最小值），单位为 log10 数量级"
+ ]
+}

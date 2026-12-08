@@ -1,0 +1,27 @@
+{
+  "split": "source_cv",
+  "set": "set_2",
+  "cond": "c08",
+  "params": {
+    "top_k": 20,
+    "votes": 3,
+    "mean_rank_max": 8,
+    "max_features": 8
+  },
+  "n_outer_train": 278,
+  "n_candidates": 116,
+  "n_features_constructed": 153,
+  "n_hit_before_cap": 11,
+  "n_selected": 8,
+  "selected": [
+    "d_instability_index",
+    "d_molar_extinction_reduced",
+    "d_percent_P",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "pI_x_coating_hbd",
+    "protein_conc_mol_l_b_log10",
+    "size_dls_lat_nm"
+  ],
+  "note": "特征在完整训练集 outer_train 上筛一次，五折共用同一清单；折内不重选特征；变换器在 outer_train 上 fit，测试集不参与"
+}

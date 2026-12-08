@@ -1,0 +1,31 @@
+{
+  "split": "batch_cv",
+  "set": "set_5",
+  "cond": "c12",
+  "params": {
+    "top_k": 20,
+    "votes": 3,
+    "mean_rank_max": 15,
+    "max_features": 12
+  },
+  "n_outer_train": 276,
+  "n_candidates": 116,
+  "n_features_constructed": 155,
+  "n_hit_before_cap": 12,
+  "n_selected": 12,
+  "selected": [
+    "d_instability_index",
+    "d_kd_hydrophobicity_std",
+    "d_net_charge_pH7.4^2",
+    "d_percent_A",
+    "d_percent_P",
+    "d_percent_T",
+    "hydrophobic_pct_x_coating_logp",
+    "hydrophobic_residue_percent_x_size_tem_lat_nm",
+    "m_wiener_index",
+    "molecular_weight_x_size_tem_lat_nm",
+    "net_charge_x_coating_tpsa",
+    "size_dls_lat_nm_log"
+  ],
+  "note": "特征在完整训练集 outer_train 上筛一次，五折共用同一清单；折内不重选特征；变换器在 outer_train 上 fit，测试集不参与"
+}

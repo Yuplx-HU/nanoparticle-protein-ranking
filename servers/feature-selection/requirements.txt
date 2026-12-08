@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+# Lazy-loaded per endpoint (installed together; the fs_xgboost / boruta
+# endpoints fail with ModuleNotFoundError without them):
+xgboost
+boruta

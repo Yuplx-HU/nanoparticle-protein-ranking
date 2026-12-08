@@ -1,0 +1,297 @@
+{
+  "n_units": 291,
+  "n_groups": 101,
+  "n_papers": 13,
+  "n_proteins": 16,
+  "n_pairs": 347,
+  "group_sizes": {
+    "2": 45,
+    "3": 38,
+    "4": 14,
+    "7": 1,
+    "8": 3
+  },
+  "units_per_paper": {
+    "10.1016-j.molstruc.2023.136413": 95,
+    "10.1016-j.cbi.2020.109364": 32,
+    "10.1039-C7NR01523B": 31,
+    "10.1021-acsami.1c04063": 28,
+    "10.1021-nn9011187": 25,
+    "10.1016-j.ijbiomac.2023.128339": 24,
+    "10.1016-j.saa.2022.120983": 16,
+    "10.1016-j.cbi.2024.111257": 14,
+    "10.1016-j.ab.2020.113975": 12,
+    "10.1016-j.molstruc.2025.141878": 8,
+    "10.1016-j.apsusc.2022.154201": 2,
+    "10.1016-j.colsurfa.2011.12.001": 2,
+    "10.1016-j.ijpx.2026.100495": 2
+  },
+  "groups_per_paper": {
+    "10.1016-j.ab.2020.113975": 4,
+    "10.1016-j.apsusc.2022.154201": 1,
+    "10.1016-j.cbi.2020.109364": 16,
+    "10.1016-j.cbi.2024.111257": 7,
+    "10.1016-j.colsurfa.2011.12.001": 1,
+    "10.1016-j.ijbiomac.2023.128339": 6,
+    "10.1016-j.ijpx.2026.100495": 1,
+    "10.1016-j.molstruc.2023.136413": 32,
+    "10.1016-j.molstruc.2025.141878": 4,
+    "10.1016-j.saa.2022.120983": 4,
+    "10.1021-acsami.1c04063": 14,
+    "10.1021-nn9011187": 7,
+    "10.1039-C7NR01523B": 4
+  },
+  "y_mean": 0.5100864553314121,
+  "y_counts": {
+    "0": 170,
+    "1": 177
+  },
+  "label": {
+    "logKb_min": 2.458486763798206,
+    "logKb_max": 13.940018155007664,
+    "span_median": 0.7835984305361454,
+    "span_min": 0.0035508805457498127,
+    "span_max": 5.730270627388089,
+    "n_span_below_0p1": 5,
+    "gap_top_median": 0.5525925782340906,
+    "gap_top_min": 0.0035508805457498127,
+    "n_gap_top_below_0p05": 6,
+    "tie_at_top": 0,
+    "tie_at_bottom": 1
+  },
+  "columns": {
+    "n_context": 11,
+    "dead": [],
+    "zero_variance": [
+      "quenching_model"
+    ],
+    "nonconstant_in_group": []
+  },
+  "delta": {
+    "n_candidates": 12,
+    "n_carriers": 0,
+    "n_all_zero": 0,
+    "n_no_pair_column": 12,
+    "carriers": [],
+    "all_zero": []
+  },
+  "protein_reuse": {
+    "n_in_one_paper": 7,
+    "n_in_two_papers": 3,
+    "n_in_three_plus": 6,
+    "top": {
+      "P01857": 7,
+      "P02768": 6,
+      "P02769": 5,
+      "P00761": 3,
+      "P02671": 3
+    }
+  },
+  "mcar": {
+    "tested": true,
+    "method": "Little (1988), EM-estimated MVN",
+    "statistic": 41.0342268143258,
+    "df": 100,
+    "p_value": 0.9999999729452751,
+    "significant": false,
+    "n_rows": 291,
+    "n_valid_columns": 16,
+    "columns": [
+      "size_tem_lat_nm",
+      "size_tem_lon_nm",
+      "size_dls_lat_nm",
+      "size_dls_lon_nm",
+      "lspr_peak_lat_nm",
+      "lspr_peak_lon_nm",
+      "zeta_np_mv",
+      "buffer_concentration",
+      "ph",
+      "temperature",
+      "incubation_time",
+      "protein_conc_mol_l",
+      "kb_m1",
+      "logKb",
+      "kb",
+      "unit_index"
+    ],
+    "per_pattern": [
+      {
+        "pattern": "0011001001011111",
+        "n": 24,
+        "vars": [
+          "size_dls_lat_nm",
+          "size_dls_lon_nm",
+          "zeta_np_mv",
+          "temperature",
+          "protein_conc_mol_l",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      },
+      {
+        "pattern": "1100000011011111",
+        "n": 25,
+        "vars": [
+          "size_tem_lat_nm",
+          "size_tem_lon_nm",
+          "ph",
+          "temperature",
+          "protein_conc_mol_l",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      },
+      {
+        "pattern": "1100000111001111",
+        "n": 16,
+        "vars": [
+          "size_tem_lat_nm",
+          "size_tem_lon_nm",
+          "buffer_concentration",
+          "ph",
+          "temperature",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      },
+      {
+        "pattern": "1100000111011111",
+        "n": 19,
+        "vars": [
+          "size_tem_lat_nm",
+          "size_tem_lon_nm",
+          "buffer_concentration",
+          "ph",
+          "temperature",
+          "protein_conc_mol_l",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      },
+      {
+        "pattern": "1100001111011111",
+        "n": 12,
+        "vars": [
+          "size_tem_lat_nm",
+          "size_tem_lon_nm",
+          "zeta_np_mv",
+          "buffer_concentration",
+          "ph",
+          "temperature",
+          "protein_conc_mol_l",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      },
+      {
+        "pattern": "1111000011011111",
+        "n": 28,
+        "vars": [
+          "size_tem_lat_nm",
+          "size_tem_lon_nm",
+          "size_dls_lat_nm",
+          "size_dls_lon_nm",
+          "ph",
+          "temperature",
+          "protein_conc_mol_l",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      },
+      {
+        "pattern": "1111001011111111",
+        "n": 127,
+        "vars": [
+          "size_tem_lat_nm",
+          "size_tem_lon_nm",
+          "size_dls_lat_nm",
+          "size_dls_lon_nm",
+          "zeta_np_mv",
+          "ph",
+          "temperature",
+          "incubation_time",
+          "protein_conc_mol_l",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      },
+      {
+        "pattern": "1111101011111111",
+        "n": 24,
+        "vars": [
+          "size_tem_lat_nm",
+          "size_tem_lon_nm",
+          "size_dls_lat_nm",
+          "size_dls_lon_nm",
+          "lspr_peak_lat_nm",
+          "zeta_np_mv",
+          "ph",
+          "temperature",
+          "incubation_time",
+          "protein_conc_mol_l",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      },
+      {
+        "pattern": "1111111011011111",
+        "n": 2,
+        "vars": [
+          "size_tem_lat_nm",
+          "size_tem_lon_nm",
+          "size_dls_lat_nm",
+          "size_dls_lon_nm",
+          "lspr_peak_lat_nm",
+          "lspr_peak_lon_nm",
+          "zeta_np_mv",
+          "ph",
+          "temperature",
+          "protein_conc_mol_l",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      },
+      {
+        "pattern": "1111111111111111",
+        "n": 14,
+        "vars": [
+          "size_tem_lat_nm",
+          "size_tem_lon_nm",
+          "size_dls_lat_nm",
+          "size_dls_lon_nm",
+          "lspr_peak_lat_nm",
+          "lspr_peak_lon_nm",
+          "zeta_np_mv",
+          "buffer_concentration",
+          "ph",
+          "temperature",
+          "incubation_time",
+          "protein_conc_mol_l",
+          "kb_m1",
+          "logKb",
+          "kb",
+          "unit_index"
+        ]
+      }
+    ],
+    "verdict": "不拒绝 MCAR（不等于证明 MCAR）"
+  }
+}

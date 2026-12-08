@@ -1,0 +1,19 @@
+panel,group,method,mean,lo,hi,n
+a,batch_cv,protein strength,0.7883120439002792,,,
+a,batch_cv,pair memory,0.8738868241809419,,,
+a,batch_cv,TabPFN,0.897086352968706,,,
+a,batch_cv,16 combinations,0.8695527355086179,0.8286532368885309,0.9005153511035864,
+a,source_cv,protein strength,0.44491134589726256,,,
+a,source_cv,pair memory,0.48449367884759215,,,
+a,source_cv,TabPFN,0.6508037444306052,,,
+a,source_cv,16 combinations,0.6332854181741248,0.5670371278525372,0.6715028126294389,
+a,pair_key_strict,protein strength,0.5,,,
+a,pair_key_strict,pair memory,0.5,,,
+a,pair_key_strict,TabPFN,0.611574074074074,,,
+a,pair_key_strict,16 combinations,0.5490162037037036,0.5041666666666667,0.611574074074074,
+b,unanimous,pair memory,0.9515398550724636,,,176.0
+b,unanimous,TabPFN,0.9603390269151139,,,176.0
+b,unanimous,16 combinations,0.9516369047619048,0.9105201863354037,0.967973602484472,176.0
+b,mixed,pair memory,0.6438062283737026,,,170.0
+b,mixed,TabPFN,0.7597231833910035,,,170.0
+b,mixed,16 combinations,0.7204455017301038,0.6730103806228374,0.7602076124567474,170.0

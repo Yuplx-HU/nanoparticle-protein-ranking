@@ -1,0 +1,39 @@
+{
+  "split": "source_cv",
+  "set": "set_3",
+  "cond": "c20",
+  "outer_train_rows": 278,
+  "outer_test_rows": 69,
+  "folds": [
+    {
+      "fold": 1,
+      "n_train": 223,
+      "n_val": 55,
+      "n_test": 69
+    },
+    {
+      "fold": 2,
+      "n_train": 222,
+      "n_val": 56,
+      "n_test": 69
+    },
+    {
+      "fold": 3,
+      "n_train": 222,
+      "n_val": 56,
+      "n_test": 69
+    },
+    {
+      "fold": 4,
+      "n_train": 222,
+      "n_val": 56,
+      "n_test": 69
+    },
+    {
+      "fold": 5,
+      "n_train": 223,
+      "n_val": 55,
+      "n_test": 69
+    }
+  ]
+}

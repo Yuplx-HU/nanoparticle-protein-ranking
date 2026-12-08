@@ -1,0 +1,92 @@
+{
+  "cond": "c12",
+  "split": "source_cv",
+  "set": "set_2",
+  "model": "svm",
+  "search": "nosearch",
+  "trials": 30,
+  "features": [
+    "d_coil_ratio",
+    "d_instability_index",
+    "d_molar_extinction_reduced",
+    "d_percent_H",
+    "d_percent_P",
+    "d_percent_T",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "pI_x_coating_hbd",
+    "protein_conc_mol_l_b_log10",
+    "size_dls_lat_nm",
+    "temperature"
+  ],
+  "best_params": {},
+  "param_rule": "众数 5/5",
+  "per_fold": [
+    {
+      "fold": 1,
+      "best_params": {},
+      "val_auc": 0.8671775223499362
+    },
+    {
+      "fold": 2,
+      "best_params": {},
+      "val_auc": 0.8355437665782492
+    },
+    {
+      "fold": 3,
+      "best_params": {},
+      "val_auc": 0.8595146871008941
+    },
+    {
+      "fold": 4,
+      "best_params": {},
+      "val_auc": 0.7586206896551725
+    },
+    {
+      "fold": 5,
+      "best_params": {},
+      "val_auc": 0.873015873015873
+    }
+  ],
+  "clf": {
+    "acc": 0.6521739130434783,
+    "prec": 0.6046511627906976,
+    "rec": 0.7878787878787878,
+    "f1w": 0.6470067173543959,
+    "f1m": 0.6485568760611206,
+    "mcc": 0.32538845935635247,
+    "auc": 0.7382154882154882
+  },
+  "rank": {
+    "top1": 0.5,
+    "down1": 0.625,
+    "kendall_b": 0.488589113385309,
+    "spearman_rho": 0.5805738430826317,
+    "bt_top1": 0.5,
+    "bt_down1": 0.625,
+    "bt_kendall_b": 0.44692244671864234,
+    "bt_spearman_rho": 0.5371619215413159,
+    "n_batch": 16,
+    "random_top1": 0.3020833333333333,
+    "top1_n2": 1.0,
+    "down1_n2": 1.0,
+    "kendall_b_n2": 1.0,
+    "spearman_rho_n2": 1.0,
+    "bt_top1_n2": 1.0,
+    "bt_down1_n2": 1.0,
+    "bt_kendall_b_n2": 1.0,
+    "bt_spearman_rho_n2": 1.0,
+    "n_batch_n2": 1,
+    "random_top1_n2": 0.5,
+    "top1_n3": 0.4666666666666667,
+    "down1_n3": 0.6,
+    "kendall_b_n3": 0.4544950542776629,
+    "spearman_rho_n3": 0.5526120992881405,
+    "bt_top1_n3": 0.4666666666666667,
+    "bt_down1_n3": 0.6,
+    "bt_kendall_b_n3": 0.4100506098332185,
+    "bt_spearman_rho_n3": 0.5063060496440702,
+    "n_batch_n3": 15,
+    "random_top1_n3": 0.28888888888888886
+  }
+}

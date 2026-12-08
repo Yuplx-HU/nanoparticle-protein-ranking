@@ -1,0 +1,88 @@
+{
+  "cond": "c08",
+  "split": "batch_cv",
+  "set": "set_4",
+  "model": "svm",
+  "search": "nosearch",
+  "trials": 30,
+  "features": [
+    "d_instability_index",
+    "d_percent_I",
+    "d_percent_P",
+    "d_percent_S",
+    "helix_ratio_x_ph",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "size_dls_lat_nm_log"
+  ],
+  "best_params": {},
+  "param_rule": "众数 5/5",
+  "per_fold": [
+    {
+      "fold": 1,
+      "best_params": {},
+      "val_auc": 0.8864795918367347
+    },
+    {
+      "fold": 2,
+      "best_params": {},
+      "val_auc": 0.8775510204081632
+    },
+    {
+      "fold": 3,
+      "best_params": {},
+      "val_auc": 0.7573435504469987
+    },
+    {
+      "fold": 4,
+      "best_params": {},
+      "val_auc": 0.6922094508301405
+    },
+    {
+      "fold": 5,
+      "best_params": {},
+      "val_auc": 0.8723544973544973
+    }
+  ],
+  "clf": {
+    "acc": 0.8382352941176471,
+    "prec": 0.9,
+    "rec": 0.7714285714285715,
+    "f1w": 0.8377095150086037,
+    "f1m": 0.837919826652221,
+    "mcc": 0.6849819511569628,
+    "auc": 0.8891774891774891
+  },
+  "rank": {
+    "top1": 0.5,
+    "down1": 0.6666666666666666,
+    "kendall_b": 0.3712541214352808,
+    "spearman_rho": 0.44746238911733754,
+    "bt_top1": 0.5555555555555556,
+    "bt_down1": 0.6666666666666666,
+    "bt_kendall_b": 0.4241641743453337,
+    "bt_spearman_rho": 0.4567216483765968,
+    "n_batch": 18,
+    "random_top1": 0.38657407407407407,
+    "top1_n2": 0.75,
+    "down1_n2": 0.75,
+    "kendall_b_n2": 0.5,
+    "spearman_rho_n2": 0.5,
+    "bt_top1_n2": 0.75,
+    "bt_down1_n2": 0.75,
+    "bt_kendall_b_n2": 0.5,
+    "bt_spearman_rho_n2": 0.5,
+    "n_batch_n2": 8,
+    "random_top1_n2": 0.5,
+    "top1_n3": 0.3,
+    "down1_n3": 0.6,
+    "kendall_b_n3": 0.2682574185835055,
+    "spearman_rho_n3": 0.4054323004112076,
+    "bt_top1_n3": 0.4,
+    "bt_down1_n3": 0.6,
+    "bt_kendall_b_n3": 0.3634955138216008,
+    "bt_spearman_rho_n3": 0.4220989670778743,
+    "n_batch_n3": 10,
+    "random_top1_n3": 0.29583333333333334
+  }
+}

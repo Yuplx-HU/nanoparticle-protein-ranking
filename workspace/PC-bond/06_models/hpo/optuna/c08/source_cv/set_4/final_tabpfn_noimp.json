@@ -1,0 +1,88 @@
+{
+  "cond": "c08",
+  "split": "source_cv",
+  "set": "set_4",
+  "model": "tabpfn_noimp",
+  "search": "optuna",
+  "trials": 30,
+  "features": [
+    "d_coil_ratio",
+    "d_helix_ratio",
+    "d_percent_P",
+    "helix_ratio_x_temperature",
+    "hydrophobic_pct_x_coating_logp",
+    "molecular_weight_x_size_tem_lat_nm",
+    "pI_x_coating_hbd",
+    "size_dls_lat_nm_log"
+  ],
+  "best_params": {},
+  "param_rule": "众数 5/5",
+  "per_fold": [
+    {
+      "fold": 1,
+      "best_params": {},
+      "val_auc": 0.9100529100529101
+    },
+    {
+      "fold": 2,
+      "best_params": {},
+      "val_auc": 0.9907407407407407
+    },
+    {
+      "fold": 3,
+      "best_params": {},
+      "val_auc": 0.9819354838709677
+    },
+    {
+      "fold": 4,
+      "best_params": {},
+      "val_auc": 0.9208173690932311
+    },
+    {
+      "fold": 5,
+      "best_params": {},
+      "val_auc": 0.9794871794871796
+    }
+  ],
+  "clf": {
+    "acc": 0.5797101449275363,
+    "prec": 0.75,
+    "rec": 0.4883720930232558,
+    "f1w": 0.5823607010873374,
+    "f1m": 0.5793567374395627,
+    "mcc": 0.21625902395858188,
+    "auc": 0.6887298747763864
+  },
+  "rank": {
+    "top1": 0.5227272727272727,
+    "down1": 0.5681818181818182,
+    "kendall_b": 0.1783918375568573,
+    "spearman_rho": 0.20491426740947355,
+    "bt_top1": 0.5454545454545454,
+    "bt_down1": 0.5909090909090909,
+    "bt_kendall_b": 0.1935433527083725,
+    "bt_spearman_rho": 0.2140051765003827,
+    "n_batch": 44,
+    "random_top1": 0.46590909090909083,
+    "top1_n2": 0.5675675675675675,
+    "down1_n2": 0.5675675675675675,
+    "kendall_b_n2": 0.13513513513513514,
+    "spearman_rho_n2": 0.13513513513513514,
+    "bt_top1_n2": 0.5675675675675675,
+    "bt_down1_n2": 0.5675675675675675,
+    "bt_kendall_b_n2": 0.13513513513513514,
+    "bt_spearman_rho_n2": 0.13513513513513514,
+    "n_batch_n2": 37,
+    "random_top1_n2": 0.5,
+    "top1_n3": 0.2857142857142857,
+    "down1_n3": 0.5714285714285714,
+    "kendall_b_n3": 0.407034407500246,
+    "spearman_rho_n3": 0.5737468237166912,
+    "bt_top1_n3": 0.42857142857142855,
+    "bt_down1_n3": 0.7142857142857143,
+    "bt_kendall_b_n3": 0.5022725027383413,
+    "bt_spearman_rho_n3": 0.6308896808595482,
+    "n_batch_n3": 7,
+    "random_top1_n3": 0.2857142857142857
+  }
+}

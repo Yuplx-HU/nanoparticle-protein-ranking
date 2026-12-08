@@ -1,0 +1,50 @@
+{
+  "strategy": "hold out protein pairs AND their proteins (test-side proteins unseen)",
+  "ratio_target": 0.2,
+  "split": "pair_key_strict/set_3",
+  "n_groups_total": 49,
+  "n_groups_test": 7,
+  "n_train": 264,
+  "n_test": 66,
+  "train_test_ratio": 4.0,
+  "ratio_samples_actual": 0.1902,
+  "y_mean_train": 0.5038,
+  "y_mean_test": 0.5455,
+  "duplicate_pair_rate": 0.0,
+  "both_proteins_seen_rate": 0.0,
+  "n_proteins_in_test": 5,
+  "n_proteins_total": 16,
+  "test_kept_out": [
+    "P02769",
+    "P02787",
+    "P12763",
+    "P69905",
+    "Q3SZR3"
+  ],
+  "selection": "partition of 16 proteins into 3 sets, chosen to minimise discarded cross-side pairs",
+  "proteins_unseen_in_train": true,
+  "set_index": 3,
+  "n_sets": 3,
+  "n_discarded_expected": 17,
+  "protein_test_side": [
+    "P02769",
+    "P02787",
+    "P12763",
+    "P69905",
+    "Q3SZR3"
+  ],
+  "protein_train_side": [
+    "P00698",
+    "P00761",
+    "P00767",
+    "P00921",
+    "P01308",
+    "P01857",
+    "P01966",
+    "P02671",
+    "P02672",
+    "P02768",
+    "P68082"
+  ],
+  "n_discarded_actual": 17
+}
